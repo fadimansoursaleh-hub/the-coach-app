@@ -1,14 +1,14 @@
 /* THE / COACH App service worker — offline app shell.
    Bump VERSION on every deploy that changes cached files. */
-var VERSION = "coach-app-v2";
+var VERSION = "coach-app-v4";
 var SHELL_CACHE = VERSION + "-shell";
 var RUNTIME_CACHE = VERSION + "-runtime";
 var SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=2",
-  "./app.js?v=2",
-  "./config.js?v=2",
+  "./styles.css?v=4",
+  "./app.js?v=4",
+  "./config.js?v=4",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
@@ -76,6 +76,23 @@ self.addEventListener("fetch", function (e) {
         return res;
       }).catch(function () { return hit; });
       return hit || network;
+    })
+  );
+});
+
+/* Water reminder tap: focus the app on Today. */
+self.addEventListener("notificationclick", function (e) {
+  e.notification.close();
+  var target = (e.notification.data && e.notification.data.url) || "./#today";
+  e.waitUntil(
+    clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        if ("focus" in list[i]) {
+          if (list[i].navigate) list[i].navigate(target).catch(function () {});
+          return list[i].focus();
+        }
+      }
+      return clients.openWindow(target);
     })
   );
 });

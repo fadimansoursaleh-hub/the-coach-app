@@ -1436,3 +1436,92 @@ body.sheet-open .tab-bar{opacity:0;pointer-events:none}
   .muscle-card,.ex-row-main,.split-card,.pick-chip,.sheet,.sheet-overlay{transition:none}
   .muscle-detail{animation:none}
 }
+
+/* ===== PROFILE EDITING + WATER REMINDERS ===== */
+.name-prompt{position:relative;background:linear-gradient(160deg,rgba(237,162,124,.4),var(--card) 68%);border-color:rgba(199,80,43,.3)}
+.name-prompt .tool-sub{line-height:1.6;margin-bottom:14px}
+.name-prompt-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--card-line);background:transparent;color:inherit;font-size:20px;cursor:pointer}
+.pf-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pf-avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:center 16%;flex:none;border:3px solid #eda27c;box-shadow:0 16px 34px -14px rgba(199,80,43,.7);background:var(--grad)}
+.pf-avatar-lg{width:92px;height:92px}
+.pf-initial{display:grid;place-items:center;color:#fff;font-size:34px;font-weight:900;background:var(--grad)}
+.pf-head-txt{display:grid;gap:4px;flex:1;min-width:140px}
+.pf-head-txt b{font-size:26px;letter-spacing:-.02em;line-height:1.1;overflow-wrap:anywhere}
+.pf-head-txt span{opacity:.72;font-weight:650;line-height:1.45}
+.pf-edit-btn{min-height:52px;justify-content:center;background:var(--grad);border:0;color:#fff;box-shadow:0 14px 30px -12px rgba(199,80,43,.65)}
+.pf-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pf-chip{background:rgba(237,162,124,.22);border:1px solid rgba(199,80,43,.22);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13.5px}
+.pf-summary-h{margin:22px 0 4px}
+.pf-moti-btn{margin-top:16px;min-height:52px;justify-content:center;width:100%}
+.pf-form{display:grid;gap:16px}
+.pf-field{display:grid;gap:8px;font-weight:850}
+.pf-field>span{font-size:14px;letter-spacing:.02em}
+.pf-select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 22px) 55%,calc(100% - 15px) 55%;background-size:7px 7px;background-repeat:no-repeat;padding-right:42px}
+.pf-seg{display:flex;flex-wrap:wrap;gap:8px}
+.pf-seg-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--card-line);background:var(--paper);color:inherit;border-radius:999px;min-height:50px;padding:9px 18px;font-weight:850;font-size:15px;cursor:pointer;transition:transform .18s,background .18s,border-color .18s,color .18s}
+html[data-theme="dark"] .pf-seg-btn{background:#141110}
+.pf-seg-btn img{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:center 16%}
+.pf-seg-btn:active{transform:scale(.95)}
+.pf-seg-btn.on{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 12px 26px -12px rgba(199,80,43,.75)}
+.pf-photo-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.pf-photo-btns{display:grid;gap:9px;flex:1;min-width:180px}
+.pf-photo-btns .btn{min-height:50px;justify-content:center}
+.pf-photo-btns .tool-note{margin:0}
+.pf-file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.wr-switch-row{display:flex;justify-content:space-between;align-items:center;gap:14px;font-weight:850;min-height:56px;padding:10px 0;cursor:pointer}
+.wr-switch-row small{display:block;font-weight:650;opacity:.68;margin-top:3px;line-height:1.45}
+.wr-switch{position:relative;flex:none;width:62px;height:36px}
+.wr-switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:2}
+.wr-switch i{position:absolute;inset:0;border-radius:999px;background:rgba(19,18,16,.18);transition:background .25s}
+html[data-theme="dark"] .wr-switch i{background:rgba(245,241,234,.22)}
+.wr-switch i::after{content:"";position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.3);transition:transform .25s var(--ease)}
+.wr-switch input:checked+i{background:var(--grad)}
+.wr-switch input:checked+i::after{transform:translateX(26px)}
+.wr-switch input:focus-visible+i{outline:2px solid var(--terra);outline-offset:3px}
+.wr-quiet{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wr-quiet label{display:grid;gap:7px;font-weight:800;font-size:14px}
+.wr-status{margin-top:16px;font-weight:750}
+.wr-help{background:rgba(192,57,43,.1);border:1px solid rgba(192,57,43,.35);border-radius:16px;padding:14px 16px;line-height:1.6;font-weight:650}
+.wr-test{margin-top:14px;min-height:52px;justify-content:center;width:100%}
+#todayWaterRem{margin-top:8px;border-top:1px solid var(--card-line)}
+@media(max-width:640px){
+  .pf-avatar{width:66px;height:66px}
+  .pf-head-txt b{font-size:23px}
+  .pf-edit-btn{width:100%}
+  .wr-quiet{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){.pf-seg-btn,.wr-switch i,.wr-switch i::after{transition:none}}
+
+/* ===== SUBSCRIBER LOCK + COACH ADMIN ===== */
+body.locked{overflow:hidden}
+body.locked .app-main,body.locked .app-topbar,body.locked .tab-bar{filter:blur(7px);pointer-events:none}
+.lock-screen{position:fixed;inset:0;z-index:130;display:grid;place-items:center;padding:20px;background:radial-gradient(800px 520px at 85% -5%,rgba(237,162,124,.5),transparent 60%),radial-gradient(700px 500px at -10% 100%,rgba(124,92,255,.25),transparent 60%),rgba(20,17,16,.72);backdrop-filter:blur(6px)}
+.lock-screen[hidden]{display:none}
+.lock-card{width:min(440px,100%);background:var(--card);color:var(--ink);border:1px solid var(--card-line);border-radius:30px;padding:30px 26px calc(24px + env(safe-area-inset-bottom,0px));box-shadow:0 40px 90px -30px rgba(0,0,0,.7);text-align:center;animation:viewIn .45s var(--ease)}
+.lock-avatar{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:center 16%;margin:0 auto 14px;border:3px solid #eda27c;box-shadow:0 18px 38px -14px rgba(199,80,43,.75)}
+.lock-card h2{font-size:30px;margin:8px 0 10px;letter-spacing:-.02em}
+.lock-card .tool-sub{line-height:1.6}
+.lock-input{margin-top:16px;text-align:center;font-weight:800;resize:none}
+.lock-btn{width:100%;min-height:58px;justify-content:center;margin-top:14px;background:var(--grad);border:0;color:#fff;box-shadow:0 16px 34px -12px rgba(199,80,43,.7)}
+.lock-coach{margin-top:16px;background:none;border:0;color:inherit;opacity:.55;font-weight:800;min-height:44px;padding:8px 16px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.invite-note{background:linear-gradient(160deg,rgba(237,162,124,.35),transparent);border:1px solid rgba(199,80,43,.25);border-radius:18px;padding:15px 17px;line-height:1.65;margin:14px 0}
+.coach-client-row{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--card-line);border-radius:18px;padding:12px 14px;margin-bottom:9px}
+html[data-theme="dark"] .coach-client-row{background:#141110}
+.coach-client-row div{flex:1;display:grid;gap:2px;min-width:0}
+.coach-client-row small{opacity:.65;font-weight:700}
+.coach-new{width:100%;min-height:52px;justify-content:center;margin:6px 0 18px}
+.coach-code-row{display:grid;grid-template-columns:1fr auto;gap:9px}
+.coach-code-row .btn{min-height:56px;justify-content:center}
+.coach-note,.coach-link{resize:vertical;line-height:1.55}
+.coach-sched{display:grid;gap:14px}
+.coach-day{display:grid;gap:8px}
+.coach-day>b{font-size:15px}
+.coach-day-chips{display:flex;flex-wrap:wrap;gap:7px}
+.coach-muscle-chip{border:1.5px solid var(--card-line);background:var(--paper);color:inherit;border-radius:999px;min-height:44px;padding:8px 14px;font-weight:800;font-size:13.5px;cursor:pointer;transition:transform .16s,background .16s,color .16s}
+html[data-theme="dark"] .coach-muscle-chip{background:#141110}
+.coach-muscle-chip:active{transform:scale(.94)}
+.coach-muscle-chip.on{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 10px 22px -10px rgba(199,80,43,.75)}
+.coach-link{margin-top:14px;font-size:13px;word-break:break-all}
+.coach-actions{display:grid;gap:9px;margin-top:14px}
+.coach-actions .btn{min-height:52px;justify-content:center}
+@media(prefers-reduced-motion:reduce){.lock-card{animation:none}.coach-muscle-chip{transition:none}}

@@ -19,5 +19,14 @@ window.COACH_CONFIG = {
   // Optional email for lead questions (reserved for a future
   // email route; MOTI currently sends via WhatsApp, or Snapchat
   // while no number is set).
-  leadEmail: ""
+  leadEmail: "",
+
+  // Coach/Admin mode PIN for Dahlia (Profile -> Coach mode, or ?coach).
+  // CHANGE THIS before real use. Honest note: this is checked in the
+  // app only (no server), so it keeps honest people out, not hackers.
+  coachPin: "0000",
+
+  // Demo/master unlock code for Fadi testing the subscriber lock.
+  // CHANGE or remove before real clients rely on the lock.
+  demoCode: "COACH2026"
 };

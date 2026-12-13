@@ -3,7 +3,9 @@ var CONFIG = Object.assign({
   coachName: "Dahlia",
   whatsappNumber: "",
   snapchatUsername: "pricilladegrant",
-  leadEmail: ""
+  leadEmail: "",
+  coachPin: "0000",
+  demoCode: "COACH2026"
 }, (typeof window !== "undefined" && window.COACH_CONFIG) || {});
 CONFIG.snapchat = String(CONFIG.snapchatUsername || "pricilladegrant").replace(/^@/, "");
 CONFIG.snapchatUrl = "https://www.snapchat.com/add/" + CONFIG.snapchat;
@@ -371,7 +373,123 @@ var I18N = {
   "exReverseCurl": "Reverse curl",
   "exFarmer": "Farmer's carry",
   "exDeadHang": "Dead hang",
-  "exPlatePinch": "Plate pinch"
+  "exPlatePinch": "Plate pinch",
+  "goal1t": "Build strength",
+  "goal1s": "Feel capable, in and out of the gym",
+  "goal2t": "Move with more confidence",
+  "goal2s": "Trust your body in everyday movement",
+  "goal3t": "Find a steadier routine",
+  "goal3s": "Training that fits your real life",
+  "goal4t": "Improve everyday movement",
+  "goal4s": "Energy, posture and ease, day to day",
+  "goal5t": "Lose weight",
+  "goal5s": "Sustainable habits, no crash diets",
+  "goal6t": "Explore personal coaching",
+  "goal6s": "Not sure yet — and that is fine",
+  "hiName": "Hi, {name} 👋",
+  "pfEdit": "Edit profile ✏️",
+  "pfEditTitle": "Edit your profile ✨",
+  "pfEditSub": "Your name, goal and details — saved only on this device.",
+  "pfYourName": "Your name",
+  "pfNamePh": "e.g. Fadi",
+  "pfDays": "Training days",
+  "pfEquipment": "Equipment",
+  "pfHeight": "Height (cm)",
+  "pfHeightPh": "e.g. 175",
+  "pfWeight": "Current weight",
+  "pfUnits": "Units",
+  "pfSave": "Save profile ✓",
+  "pfSaved": "Profile saved 🎉",
+  "pfPhoto": "Profile photo",
+  "pfPhotoUpload": "Upload photo 📸",
+  "pfPhotoRemove": "Remove photo",
+  "pfPhotoHint": "Optional. It is shrunk and stored only on this device 🔒",
+  "pfPhotoTooBig": "That photo is too big — please pick one under 8 MB 🙏",
+  "pfPhotoBadType": "Please pick an image file 📸",
+  "pfInvalidHeight": "Height looks off — use cm, like 175 🙏",
+  "pfInvalidWeight": "Weight looks off — please check it 🙏",
+  "pfSummaryTitle": "Your MOTI summary",
+  "pfThemeLight": "Light ☀️",
+  "pfThemeDark": "Dark 🌙",
+  "namePromptT": "Make it yours 👋",
+  "namePromptP": "Add your name and goal so MOTI and your plan feel personal.",
+  "namePromptBtn": "Add your name →",
+  "namePromptDismiss": "Dismiss",
+  "wrTitle": "Water reminders 💧",
+  "wrSub": "A gentle nudge to drink, until you reach today's goal.",
+  "wrToggle": "Water reminders",
+  "wrEvery": "Remind me every",
+  "wrQuiet": "Quiet hours",
+  "wrQuietFrom": "From",
+  "wrQuietTo": "Until",
+  "wrTest": "Send a test notification 🔔",
+  "wrNote": "Reminders work best when the app is installed on your home screen. Some phones pause them when the app is fully closed.",
+  "wrDenied": "Notifications are blocked. Allow them in your browser or site settings for this app, then turn reminders on again 🙏",
+  "wrUnsupported": "This browser can't show notifications here. Install the app to your home screen and try again 📱",
+  "wrOn": "Water reminders on 💧",
+  "wrOff": "Water reminders off",
+  "wrNotifTitle": "Time for water 💧",
+  "wrNotifBody": "A glass now keeps your streak — and your energy — going.",
+  "wrTestTitle": "MOTI test 💧",
+  "wrTestBody": "It works! Water reminders will look like this.",
+  "wrStatusOn": "On · every {n}h · quiet {from}–{to}",
+  "wrStatusOff": "Off — turn on for gentle water nudges.",
+  "wrGoalDone": "Today's water goal reached 🎉 Reminders rest until tomorrow.",
+  "wrEnableFirst": "Turn water reminders on first 💧",
+  "lockTitle": "Subscribers only 🔒",
+  "lockSub": "Enter your client code, or paste the invite link Dahlia sent you.",
+  "lockPh": "Client code or invite link…",
+  "lockBtn": "Unlock my app →",
+  "lockWrong": "That code doesn't look right. Check it and try again 🙏",
+  "lockExpired": "This invite has expired. Message Dahlia for a fresh link 💌",
+  "lockHint": "No code yet? Message Dahlia on Snapchat @pricilladegrant to subscribe.",
+  "lockAttempts": "Still stuck? Ask Dahlia to resend your invite link — one tap and you're in.",
+  "coachMode": "Coach mode",
+  "coachPinTitle": "Coach mode 🔐",
+  "coachPinSub": "Dahlia only. Enter the coach PIN from config.js.",
+  "coachPinPh": "Coach PIN",
+  "coachPinWrong": "Wrong PIN 🙏",
+  "coachTitle": "Coach mode 👩‍🏫",
+  "coachSub": "Create a client, build their week, send one invite link. Their schedule is ready when they tap it.",
+  "coachClients": "My clients",
+  "coachNoClients": "No clients yet — create your first below 🌱",
+  "coachNew": "＋ New client",
+  "coachClientName": "Client name",
+  "coachCode": "Client code",
+  "coachRegen": "New code",
+  "coachNote": "Note from Dahlia (optional)",
+  "coachNotePh": "e.g. We start Monday — proud of you already!",
+  "coachExpiry": "Expiry date (optional)",
+  "coachSchedule": "Weekly schedule",
+  "coachGenerate": "Generate invite link ✨",
+  "coachLink": "Invite link",
+  "coachCopyLink": "Copy invite link",
+  "coachShare": "Share…",
+  "coachCopyMsg": "Copy message for WhatsApp / Snapchat",
+  "coachCopied": "Copied ✓",
+  "coachEdit": "Edit",
+  "coachDelete": "Delete",
+  "coachDeleteConfirm": "Delete this client from this device?",
+  "coachUpdated": "Updated {date}",
+  "coachSavedClient": "Client saved 🎉",
+  "coachNameRequired": "Add the client's name first 🙏",
+  "coachLocalNote": "Client list lives only on this device. Codes are checked in the app (no server), so keep invite links private.",
+  "inviteWelcomeT": "Dahlia sent your schedule 🎉",
+  "inviteUpdatedT": "Dahlia updated your schedule ✨",
+  "inviteWelcomeP": "Welcome, {name}! Your week is already set up — just tap Start.",
+  "inviteNoteFrom": "From Dahlia:",
+  "inviteExpires": "Access until {date}",
+  "inviteStart": "Start training →",
+  "inviteInvalid": "That invite link looks damaged. Ask Dahlia to resend it 🙏",
+  "subTitle": "Subscription",
+  "subActive": "Active ✅",
+  "subCode": "Client code",
+  "subExpires": "Access until",
+  "subNoExpiry": "No expiry",
+  "subUpdated": "Schedule updated",
+  "subLock": "Lock app 🔒",
+  "subDemo": "Demo access",
+  "inviteWeek": "Your week"
  },
  "es": {
   "docTitle": "THE / COACH App",
@@ -733,7 +851,123 @@ var I18N = {
   "exReverseCurl": "Curl inverso",
   "exFarmer": "Paseo del granjero",
   "exDeadHang": "Colgarse de la barra",
-  "exPlatePinch": "Pinza con disco"
+  "exPlatePinch": "Pinza con disco",
+  "goal1t": "Ganar fuerza",
+  "goal1s": "Siéntete capaz dentro y fuera del gimnasio",
+  "goal2t": "Moverte con más confianza",
+  "goal2s": "Confía en tu cuerpo en el día a día",
+  "goal3t": "Una rutina más estable",
+  "goal3s": "Entrenamiento que encaja en tu vida real",
+  "goal4t": "Mejorar el movimiento diario",
+  "goal4s": "Energía, postura y facilidad cada día",
+  "goal5t": "Perder peso",
+  "goal5s": "Hábitos sostenibles, sin dietas extremas",
+  "goal6t": "Explorar el coaching personal",
+  "goal6s": "Aún no lo sabes, y está bien",
+  "hiName": "Hola, {name} 👋",
+  "pfEdit": "Editar perfil ✏️",
+  "pfEditTitle": "Edita tu perfil ✨",
+  "pfEditSub": "Tu nombre, objetivo y datos: solo se guardan en este dispositivo.",
+  "pfYourName": "Tu nombre",
+  "pfNamePh": "p. ej. Fadi",
+  "pfDays": "Días de entrenamiento",
+  "pfEquipment": "Equipamiento",
+  "pfHeight": "Altura (cm)",
+  "pfHeightPh": "p. ej. 175",
+  "pfWeight": "Peso actual",
+  "pfUnits": "Unidades",
+  "pfSave": "Guardar perfil ✓",
+  "pfSaved": "Perfil guardado 🎉",
+  "pfPhoto": "Foto de perfil",
+  "pfPhotoUpload": "Subir foto 📸",
+  "pfPhotoRemove": "Quitar foto",
+  "pfPhotoHint": "Opcional. Se reduce y se guarda solo en este dispositivo 🔒",
+  "pfPhotoTooBig": "Esa foto es demasiado grande: elige una de menos de 8 MB 🙏",
+  "pfPhotoBadType": "Elige un archivo de imagen 📸",
+  "pfInvalidHeight": "La altura no parece correcta: usa cm, como 175 🙏",
+  "pfInvalidWeight": "El peso no parece correcto: revísalo 🙏",
+  "pfSummaryTitle": "Tu resumen con MOTI",
+  "pfThemeLight": "Claro ☀️",
+  "pfThemeDark": "Oscuro 🌙",
+  "namePromptT": "Hazlo tuyo 👋",
+  "namePromptP": "Añade tu nombre y tu objetivo para que MOTI y tu plan sean personales.",
+  "namePromptBtn": "Añadir mi nombre →",
+  "namePromptDismiss": "Descartar",
+  "wrTitle": "Recordatorios de agua 💧",
+  "wrSub": "Un aviso suave para beber, hasta alcanzar la meta de hoy.",
+  "wrToggle": "Recordatorios de agua",
+  "wrEvery": "Avísame cada",
+  "wrQuiet": "Horas de silencio",
+  "wrQuietFrom": "Desde",
+  "wrQuietTo": "Hasta",
+  "wrTest": "Enviar notificación de prueba 🔔",
+  "wrNote": "Los recordatorios funcionan mejor con la app instalada en tu pantalla de inicio. Algunos teléfonos los pausan si la app está totalmente cerrada.",
+  "wrDenied": "Las notificaciones están bloqueadas. Permítelas en los ajustes del navegador o del sitio para esta app y vuelve a activarlos 🙏",
+  "wrUnsupported": "Este navegador no puede mostrar notificaciones aquí. Instala la app en tu pantalla de inicio e inténtalo de nuevo 📱",
+  "wrOn": "Recordatorios de agua activados 💧",
+  "wrOff": "Recordatorios de agua desactivados",
+  "wrNotifTitle": "Hora de beber agua 💧",
+  "wrNotifBody": "Un vaso ahora mantiene tu racha y tu energía.",
+  "wrTestTitle": "Prueba de MOTI 💧",
+  "wrTestBody": "¡Funciona! Así se verán los recordatorios de agua.",
+  "wrStatusOn": "Activado · cada {n} h · silencio {from}–{to}",
+  "wrStatusOff": "Desactivado: actívalo para avisos suaves de agua.",
+  "wrGoalDone": "Meta de agua de hoy alcanzada 🎉 Los recordatorios descansan hasta mañana.",
+  "wrEnableFirst": "Activa primero los recordatorios de agua 💧",
+  "lockTitle": "Solo suscriptores 🔒",
+  "lockSub": "Escribe tu código de cliente o pega el enlace de invitación que te envió Dahlia.",
+  "lockPh": "Código de cliente o enlace…",
+  "lockBtn": "Desbloquear mi app →",
+  "lockWrong": "Ese código no parece correcto. Revísalo e inténtalo de nuevo 🙏",
+  "lockExpired": "Esta invitación caducó. Pídele a Dahlia un enlace nuevo 💌",
+  "lockHint": "¿Aún sin código? Escribe a Dahlia en Snapchat @pricilladegrant para suscribirte.",
+  "lockAttempts": "¿Sigues atascado? Pide a Dahlia que reenvíe tu enlace: un toque y entras.",
+  "coachMode": "Modo entrenadora",
+  "coachPinTitle": "Modo entrenadora 🔐",
+  "coachPinSub": "Solo Dahlia. Escribe el PIN de config.js.",
+  "coachPinPh": "PIN de entrenadora",
+  "coachPinWrong": "PIN incorrecto 🙏",
+  "coachTitle": "Modo entrenadora 👩‍🏫",
+  "coachSub": "Crea una clienta, arma su semana y envía un enlace. Su horario estará listo al tocarlo.",
+  "coachClients": "Mis clientes",
+  "coachNoClients": "Aún no hay clientes: crea el primero abajo 🌱",
+  "coachNew": "＋ Nuevo cliente",
+  "coachClientName": "Nombre del cliente",
+  "coachCode": "Código del cliente",
+  "coachRegen": "Código nuevo",
+  "coachNote": "Nota de Dahlia (opcional)",
+  "coachNotePh": "p. ej. Empezamos el lunes, ¡ya estoy orgullosa!",
+  "coachExpiry": "Fecha de caducidad (opcional)",
+  "coachSchedule": "Horario semanal",
+  "coachGenerate": "Generar enlace de invitación ✨",
+  "coachLink": "Enlace de invitación",
+  "coachCopyLink": "Copiar enlace",
+  "coachShare": "Compartir…",
+  "coachCopyMsg": "Copiar mensaje para WhatsApp / Snapchat",
+  "coachCopied": "Copiado ✓",
+  "coachEdit": "Editar",
+  "coachDelete": "Borrar",
+  "coachDeleteConfirm": "¿Borrar este cliente de este dispositivo?",
+  "coachUpdated": "Actualizado {date}",
+  "coachSavedClient": "Cliente guardado 🎉",
+  "coachNameRequired": "Añade primero el nombre del cliente 🙏",
+  "coachLocalNote": "La lista vive solo en este dispositivo. Los códigos se comprueban en la app (sin servidor): mantén los enlaces privados.",
+  "inviteWelcomeT": "Dahlia te envió tu horario 🎉",
+  "inviteUpdatedT": "Dahlia actualizó tu horario ✨",
+  "inviteWelcomeP": "¡Hola, {name}! Tu semana ya está lista: toca Empezar.",
+  "inviteNoteFrom": "De Dahlia:",
+  "inviteExpires": "Acceso hasta {date}",
+  "inviteStart": "Empezar a entrenar →",
+  "inviteInvalid": "Ese enlace parece dañado. Pide a Dahlia que lo reenvíe 🙏",
+  "subTitle": "Suscripción",
+  "subActive": "Activa ✅",
+  "subCode": "Código de cliente",
+  "subExpires": "Acceso hasta",
+  "subNoExpiry": "Sin caducidad",
+  "subUpdated": "Horario actualizado",
+  "subLock": "Bloquear app 🔒",
+  "subDemo": "Acceso demo",
+  "inviteWeek": "Tu semana"
  },
  "fr": {
   "docTitle": "THE / COACH App",
@@ -1095,7 +1329,123 @@ var I18N = {
   "exReverseCurl": "Curl inversé",
   "exFarmer": "Marche du fermier",
   "exDeadHang": "Suspension à la barre",
-  "exPlatePinch": "Pincement de disque"
+  "exPlatePinch": "Pincement de disque",
+  "goal1t": "Gagner en force",
+  "goal1s": "Te sentir capable, en salle et ailleurs",
+  "goal2t": "Bouger avec plus de confiance",
+  "goal2s": "Faire confiance à ton corps au quotidien",
+  "goal3t": "Une routine plus régulière",
+  "goal3s": "Un entraînement adapté à ta vraie vie",
+  "goal4t": "Améliorer les mouvements du quotidien",
+  "goal4s": "Énergie, posture et aisance chaque jour",
+  "goal5t": "Perdre du poids",
+  "goal5s": "Des habitudes durables, sans régime extrême",
+  "goal6t": "Découvrir le coaching personnel",
+  "goal6s": "Pas encore sûr, et c'est très bien",
+  "hiName": "Salut, {name} 👋",
+  "pfEdit": "Modifier le profil ✏️",
+  "pfEditTitle": "Modifie ton profil ✨",
+  "pfEditSub": "Ton nom, ton objectif et tes infos — gardés uniquement sur cet appareil.",
+  "pfYourName": "Ton nom",
+  "pfNamePh": "ex. Fadi",
+  "pfDays": "Jours d'entraînement",
+  "pfEquipment": "Équipement",
+  "pfHeight": "Taille (cm)",
+  "pfHeightPh": "ex. 175",
+  "pfWeight": "Poids actuel",
+  "pfUnits": "Unités",
+  "pfSave": "Enregistrer ✓",
+  "pfSaved": "Profil enregistré 🎉",
+  "pfPhoto": "Photo de profil",
+  "pfPhotoUpload": "Ajouter une photo 📸",
+  "pfPhotoRemove": "Retirer la photo",
+  "pfPhotoHint": "Facultatif. Elle est réduite et gardée uniquement sur cet appareil 🔒",
+  "pfPhotoTooBig": "Cette photo est trop lourde — choisis-en une de moins de 8 Mo 🙏",
+  "pfPhotoBadType": "Choisis un fichier image 📸",
+  "pfInvalidHeight": "La taille semble fausse — en cm, comme 175 🙏",
+  "pfInvalidWeight": "Le poids semble faux — vérifie-le 🙏",
+  "pfSummaryTitle": "Ton résumé MOTI",
+  "pfThemeLight": "Clair ☀️",
+  "pfThemeDark": "Sombre 🌙",
+  "namePromptT": "À toi de jouer 👋",
+  "namePromptP": "Ajoute ton nom et ton objectif pour un plan vraiment personnel.",
+  "namePromptBtn": "Ajouter mon nom →",
+  "namePromptDismiss": "Ignorer",
+  "wrTitle": "Rappels d'eau 💧",
+  "wrSub": "Un petit rappel pour boire, jusqu'à l'objectif du jour.",
+  "wrToggle": "Rappels d'eau",
+  "wrEvery": "Me rappeler toutes les",
+  "wrQuiet": "Heures calmes",
+  "wrQuietFrom": "De",
+  "wrQuietTo": "À",
+  "wrTest": "Envoyer une notification test 🔔",
+  "wrNote": "Les rappels marchent mieux avec l'app installée sur l'écran d'accueil. Certains téléphones les mettent en pause quand l'app est complètement fermée.",
+  "wrDenied": "Les notifications sont bloquées. Autorise-les dans les réglages du navigateur ou du site pour cette app, puis réactive les rappels 🙏",
+  "wrUnsupported": "Ce navigateur ne peut pas afficher de notifications ici. Installe l'app sur ton écran d'accueil et réessaie 📱",
+  "wrOn": "Rappels d'eau activés 💧",
+  "wrOff": "Rappels d'eau désactivés",
+  "wrNotifTitle": "C'est l'heure de boire 💧",
+  "wrNotifBody": "Un verre maintenant, et ta série — et ton énergie — continuent.",
+  "wrTestTitle": "Test MOTI 💧",
+  "wrTestBody": "Ça marche ! Tes rappels d'eau ressembleront à ça.",
+  "wrStatusOn": "Activé · toutes les {n} h · calme {from}–{to}",
+  "wrStatusOff": "Désactivé — active pour de doux rappels d'eau.",
+  "wrGoalDone": "Objectif d'eau du jour atteint 🎉 Les rappels se reposent jusqu'à demain.",
+  "wrEnableFirst": "Active d'abord les rappels d'eau 💧",
+  "lockTitle": "Abonnés uniquement 🔒",
+  "lockSub": "Entre ton code client, ou colle le lien d'invitation envoyé par Dahlia.",
+  "lockPh": "Code client ou lien d'invitation…",
+  "lockBtn": "Déverrouiller mon app →",
+  "lockWrong": "Ce code semble incorrect. Vérifie et réessaie 🙏",
+  "lockExpired": "Cette invitation a expiré. Demande un nouveau lien à Dahlia 💌",
+  "lockHint": "Pas encore de code ? Écris à Dahlia sur Snapchat @pricilladegrant pour t'abonner.",
+  "lockAttempts": "Toujours bloqué ? Demande à Dahlia de renvoyer ton lien — un tap et tu es dedans.",
+  "coachMode": "Mode coach",
+  "coachPinTitle": "Mode coach 🔐",
+  "coachPinSub": "Dahlia uniquement. Entre le PIN de config.js.",
+  "coachPinPh": "PIN coach",
+  "coachPinWrong": "PIN incorrect 🙏",
+  "coachTitle": "Mode coach 👩‍🏫",
+  "coachSub": "Crée une cliente, construis sa semaine, envoie un lien. Son programme est prêt dès le premier tap.",
+  "coachClients": "Mes clientes",
+  "coachNoClients": "Aucune cliente pour l'instant — crée la première ci-dessous 🌱",
+  "coachNew": "＋ Nouvelle cliente",
+  "coachClientName": "Nom de la cliente",
+  "coachCode": "Code cliente",
+  "coachRegen": "Nouveau code",
+  "coachNote": "Mot de Dahlia (facultatif)",
+  "coachNotePh": "ex. On commence lundi — déjà fière de toi !",
+  "coachExpiry": "Date d'expiration (facultatif)",
+  "coachSchedule": "Programme hebdomadaire",
+  "coachGenerate": "Générer le lien d'invitation ✨",
+  "coachLink": "Lien d'invitation",
+  "coachCopyLink": "Copier le lien",
+  "coachShare": "Partager…",
+  "coachCopyMsg": "Copier le message WhatsApp / Snapchat",
+  "coachCopied": "Copié ✓",
+  "coachEdit": "Modifier",
+  "coachDelete": "Supprimer",
+  "coachDeleteConfirm": "Supprimer cette cliente de cet appareil ?",
+  "coachUpdated": "Mis à jour {date}",
+  "coachSavedClient": "Cliente enregistrée 🎉",
+  "coachNameRequired": "Ajoute d'abord le nom de la cliente 🙏",
+  "coachLocalNote": "La liste reste sur cet appareil. Les codes sont vérifiés dans l'app (sans serveur) : garde les liens privés.",
+  "inviteWelcomeT": "Dahlia t'a envoyé ton programme 🎉",
+  "inviteUpdatedT": "Dahlia a mis à jour ton programme ✨",
+  "inviteWelcomeP": "Bienvenue, {name} ! Ta semaine est déjà prête — tap Commencer.",
+  "inviteNoteFrom": "De Dahlia :",
+  "inviteExpires": "Accès jusqu'au {date}",
+  "inviteStart": "Commencer →",
+  "inviteInvalid": "Ce lien semble endommagé. Demande à Dahlia de le renvoyer 🙏",
+  "subTitle": "Abonnement",
+  "subActive": "Actif ✅",
+  "subCode": "Code cliente",
+  "subExpires": "Accès jusqu'au",
+  "subNoExpiry": "Sans expiration",
+  "subUpdated": "Programme mis à jour",
+  "subLock": "Verrouiller l'app 🔒",
+  "subDemo": "Accès démo",
+  "inviteWeek": "Ta semaine"
  },
  "pt": {
   "docTitle": "THE / COACH App",
@@ -1457,7 +1807,123 @@ var I18N = {
   "exReverseCurl": "Rosca inversa",
   "exFarmer": "Farmer's carry",
   "exDeadHang": "Dead hang",
-  "exPlatePinch": "Plate pinch"
+  "exPlatePinch": "Plate pinch",
+  "goal1t": "Ganhar força",
+  "goal1s": "Sentir-se capaz dentro e fora do ginásio",
+  "goal2t": "Mover-se com mais confiança",
+  "goal2s": "Confiar no corpo no dia a dia",
+  "goal3t": "Uma rotina mais estável",
+  "goal3s": "Treino que cabe na sua vida real",
+  "goal4t": "Melhorar o movimento diário",
+  "goal4s": "Energia, postura e leveza todos os dias",
+  "goal5t": "Perder peso",
+  "goal5s": "Hábitos sustentáveis, sem dietas extremas",
+  "goal6t": "Explorar o coaching pessoal",
+  "goal6s": "Ainda não sabe, e está tudo bem",
+  "hiName": "Olá, {name} 👋",
+  "pfEdit": "Editar perfil ✏️",
+  "pfEditTitle": "Edite o seu perfil ✨",
+  "pfEditSub": "O seu nome, objetivo e dados — guardados só neste aparelho.",
+  "pfYourName": "O seu nome",
+  "pfNamePh": "ex. Fadi",
+  "pfDays": "Dias de treino",
+  "pfEquipment": "Equipamento",
+  "pfHeight": "Altura (cm)",
+  "pfHeightPh": "ex. 175",
+  "pfWeight": "Peso atual",
+  "pfUnits": "Unidades",
+  "pfSave": "Guardar perfil ✓",
+  "pfSaved": "Perfil guardado 🎉",
+  "pfPhoto": "Foto de perfil",
+  "pfPhotoUpload": "Enviar foto 📸",
+  "pfPhotoRemove": "Remover foto",
+  "pfPhotoHint": "Opcional. É reduzida e guardada só neste aparelho 🔒",
+  "pfPhotoTooBig": "Essa foto é grande demais — escolha uma com menos de 8 MB 🙏",
+  "pfPhotoBadType": "Escolha um ficheiro de imagem 📸",
+  "pfInvalidHeight": "A altura parece errada — use cm, como 175 🙏",
+  "pfInvalidWeight": "O peso parece errado — verifique 🙏",
+  "pfSummaryTitle": "O seu resumo MOTI",
+  "pfThemeLight": "Claro ☀️",
+  "pfThemeDark": "Escuro 🌙",
+  "namePromptT": "Torne-o seu 👋",
+  "namePromptP": "Adicione o seu nome e objetivo para um plano pessoal.",
+  "namePromptBtn": "Adicionar o meu nome →",
+  "namePromptDismiss": "Dispensar",
+  "wrTitle": "Lembretes de água 💧",
+  "wrSub": "Um aviso suave para beber, até atingir a meta de hoje.",
+  "wrToggle": "Lembretes de água",
+  "wrEvery": "Lembrar-me a cada",
+  "wrQuiet": "Horas de silêncio",
+  "wrQuietFrom": "Das",
+  "wrQuietTo": "Às",
+  "wrTest": "Enviar notificação de teste 🔔",
+  "wrNote": "Os lembretes funcionam melhor com a app instalada no ecrã principal. Alguns telemóveis pausam-nos quando a app está totalmente fechada.",
+  "wrDenied": "As notificações estão bloqueadas. Permita-as nas definições do navegador ou do site para esta app e volte a ativar 🙏",
+  "wrUnsupported": "Este navegador não mostra notificações aqui. Instale a app no ecrã principal e tente de novo 📱",
+  "wrOn": "Lembretes de água ativados 💧",
+  "wrOff": "Lembretes de água desativados",
+  "wrNotifTitle": "Hora de beber água 💧",
+  "wrNotifBody": "Um copo agora mantém a sua sequência — e a energia.",
+  "wrTestTitle": "Teste MOTI 💧",
+  "wrTestBody": "Funciona! Os lembretes de água serão assim.",
+  "wrStatusOn": "Ativado · a cada {n} h · silêncio {from}–{to}",
+  "wrStatusOff": "Desativado — ative para lembretes suaves de água.",
+  "wrGoalDone": "Meta de água de hoje atingida 🎉 Os lembretes descansam até amanhã.",
+  "wrEnableFirst": "Ative primeiro os lembretes de água 💧",
+  "lockTitle": "Só para subscritores 🔒",
+  "lockSub": "Introduza o seu código de cliente ou cole o link de convite que a Dahlia enviou.",
+  "lockPh": "Código de cliente ou link…",
+  "lockBtn": "Desbloquear a app →",
+  "lockWrong": "Esse código não parece certo. Verifique e tente de novo 🙏",
+  "lockExpired": "Este convite expirou. Peça à Dahlia um link novo 💌",
+  "lockHint": "Ainda sem código? Fale com a Dahlia no Snapchat @pricilladegrant para subscrever.",
+  "lockAttempts": "Continua preso? Peça à Dahlia para reenviar o link — um toque e entra.",
+  "coachMode": "Modo treinadora",
+  "coachPinTitle": "Modo treinadora 🔐",
+  "coachPinSub": "Só a Dahlia. Introduza o PIN do config.js.",
+  "coachPinPh": "PIN da treinadora",
+  "coachPinWrong": "PIN errado 🙏",
+  "coachTitle": "Modo treinadora 👩‍🏫",
+  "coachSub": "Crie uma cliente, monte a semana dela e envie um link. O horário fica pronto ao tocar.",
+  "coachClients": "As minhas clientes",
+  "coachNoClients": "Ainda sem clientes — crie a primeira abaixo 🌱",
+  "coachNew": "＋ Nova cliente",
+  "coachClientName": "Nome da cliente",
+  "coachCode": "Código da cliente",
+  "coachRegen": "Novo código",
+  "coachNote": "Nota da Dahlia (opcional)",
+  "coachNotePh": "ex. Começamos segunda — já tenho orgulho!",
+  "coachExpiry": "Data de validade (opcional)",
+  "coachSchedule": "Horário semanal",
+  "coachGenerate": "Gerar link de convite ✨",
+  "coachLink": "Link de convite",
+  "coachCopyLink": "Copiar link",
+  "coachShare": "Partilhar…",
+  "coachCopyMsg": "Copiar mensagem para WhatsApp / Snapchat",
+  "coachCopied": "Copiado ✓",
+  "coachEdit": "Editar",
+  "coachDelete": "Apagar",
+  "coachDeleteConfirm": "Apagar esta cliente deste aparelho?",
+  "coachUpdated": "Atualizado {date}",
+  "coachSavedClient": "Cliente guardada 🎉",
+  "coachNameRequired": "Adicione primeiro o nome da cliente 🙏",
+  "coachLocalNote": "A lista vive só neste aparelho. Os códigos são verificados na app (sem servidor): mantenha os links privados.",
+  "inviteWelcomeT": "A Dahlia enviou o seu horário 🎉",
+  "inviteUpdatedT": "A Dahlia atualizou o seu horário ✨",
+  "inviteWelcomeP": "Bem-vinda, {name}! A sua semana já está pronta — toque em Começar.",
+  "inviteNoteFrom": "Da Dahlia:",
+  "inviteExpires": "Acesso até {date}",
+  "inviteStart": "Começar a treinar →",
+  "inviteInvalid": "Esse link parece danificado. Peça à Dahlia para reenviar 🙏",
+  "subTitle": "Subscrição",
+  "subActive": "Ativa ✅",
+  "subCode": "Código de cliente",
+  "subExpires": "Acesso até",
+  "subNoExpiry": "Sem validade",
+  "subUpdated": "Horário atualizado",
+  "subLock": "Bloquear app 🔒",
+  "subDemo": "Acesso demo",
+  "inviteWeek": "A sua semana"
  }
 };
 
@@ -1989,7 +2455,7 @@ var I18N = {
   /* ---------- MOTI free-text chat (Gemini via /api/chat, graceful fallback) ---------- */
   var chatForm = document.getElementById("chatForm"), chatInput = document.getElementById("chatInput"),
       chatLog = document.getElementById("chatLog"), chatHistory = [];
-  function esc(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function esc(t){ return String(t == null ? "" : t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
   function bubble(text, who){
     var d = document.createElement("div"); d.className = "bubble " + who; d.textContent = text;
     if(who === "bot"){
@@ -2099,16 +2565,87 @@ var I18N = {
   function saveProfile(){
     try{
       if(!gTrail.length) return;
+      var prev = loadProfile() || {};
+      var prof = Object.assign({}, prev.profile || {});
+      if(gAnswers.name && gAnswers.name.text) prof.name = gAnswers.name.text;
+      if(selected) prof.goal = selected;
+      ["experience","days","equipment"].forEach(function(id){
+        if(gAnswers[id] && gAnswers[id].en)
+          prof[id === "experience" ? "level" : id] = gAnswers[id].en;
+      });
       localStorage.setItem("coach_profile", JSON.stringify({
         answers:gAnswers, trail:gTrail, selected:selected,
-        done:gDone, idx:gIdx, savedAt:Date.now()
+        done:gDone, idx:gIdx, savedAt:Date.now(), profile:prof
       }));
     }catch(e){}
     renderToday();
+    if(typeof renderProfile === "function") renderProfile();
   }
   function loadProfile(){
     try{ return JSON.parse(localStorage.getItem("coach_profile") || "null"); }
     catch(e){ return null; }
+  }
+  /* Editable profile merged into coach_profile.profile; MOTI answers stay in sync. */
+  function profileData(){
+    var p = loadProfile() || {}, a = p.answers || {}, pr = p.profile || {};
+    function ans(id){ var x = a[id]; return x && !x.skipped ? x : null; }
+    function pick(field, id, prop){
+      if(pr[field]) return pr[field];
+      var x = ans(id); return x ? (x[prop] || "") : "";
+    }
+    return {
+      name: pick("name", "name", "text"),
+      goal: pick("goal", "goal", "en") || p.selected || "",
+      level: pick("level", "experience", "en"),
+      days: pick("days", "days", "en"),
+      equipment: pick("equipment", "equipment", "en"),
+      heightCm: pr.heightCm || null,
+      photo: pr.photo || "",
+      raw: p
+    };
+  }
+  function saveProfileData(patch){
+    var p = loadProfile() || {answers:{}, trail:[], selected:null, done:false, idx:0};
+    p.profile = Object.assign({}, p.profile || {}, patch, {updatedAt:Date.now()});
+    p.answers = p.answers || {};
+    var keyFor = {
+      experience:{"Complete beginner":"optExp1","Some experience":"optExp2","Training regularly":"optExp3"},
+      days:{"2 days":"optDays1","3 days":"optDays2","4 days":"optDays3","5+ days":"optDays4"},
+      equipment:{"Full gym":"optEquip1","Dumbbells at home":"optEquip2","Resistance bands":"optEquipBands","Bodyweight only":"optEquip3"}
+    };
+    function sync(id, en){
+      if(en === undefined) return;
+      if(!en){ p.answers[id] = {skipped:true}; return; }
+      var key = null;
+      if(id === "goal"){
+        var gi = goals.findIndex(function(g){ return g.t === en; });
+        if(gi >= 0) key = "goal" + (gi + 1) + "t";
+      } else key = (keyFor[id] || {})[en] || null;
+      p.answers[id] = {en:en, key:key, val:null, text:null};
+      (p.trail || []).forEach(function(e){
+        if(e.stepId === id){ e.displayKey = key; e.displayText = null; e.skipped = false; }
+      });
+    }
+    if(patch.name !== undefined){
+      p.answers.name = patch.name ? {en:null, key:null, val:null, text:patch.name}
+                                  : {skipped:true};
+      (p.trail || []).forEach(function(e){
+        if(e.stepId === "name"){ e.displayText = patch.name || null; e.nameVal = patch.name || null; }
+      });
+    }
+    sync("goal", patch.goal);
+    sync("experience", patch.level);
+    sync("days", patch.days);
+    sync("equipment", patch.equipment);
+    if(patch.goal !== undefined) p.selected = patch.goal || null;
+    p.savedAt = Date.now();
+    try{ localStorage.setItem("coach_profile", JSON.stringify(p)); }catch(e){}
+    if(gStarted){
+      gAnswers = Object.assign({}, gAnswers, p.answers);
+      if(patch.goal !== undefined) selected = patch.goal || null;
+      if(gDone) buildSummary();
+    }
+    return p;
   }
   function restoreProfile(){
     var p = loadProfile(); if(!p) return false;
@@ -2155,14 +2692,19 @@ var I18N = {
     }
     var p = loadProfile(), wb = document.getElementById("welcomeBack"),
         pa = document.getElementById("profileActions");
-    if(p && p.trail && p.trail.length){
-      var nm = p.answers && p.answers.name && p.answers.name.text;
+    var nm = profileData().name;
+    if(nm){
       wb.hidden = false;
-      wb.textContent = nm ? t("welcomeBack").replace("{name}", nm)
-                          : t("welcomeBackNoName");
+      wb.textContent = t("hiName").replace("{name}", nm);
+    } else if(p && p.trail && p.trail.length){
+      wb.hidden = false;
+      wb.textContent = t("welcomeBackNoName");
+    } else wb.hidden = true;
+    if(p && p.trail && p.trail.length){
       pa.hidden = false;
       document.getElementById("sendAgainBtn").style.display = p.done ? "" : "none";
-    } else { wb.hidden = true; pa.hidden = true; }
+    } else pa.hidden = true;
+    if(typeof renderNamePrompt === "function") renderNamePrompt();
   }
   document.getElementById("checkinBtn").addEventListener("click", function(){
     var list = checkins(), today = dayKey(new Date());
@@ -3157,6 +3699,7 @@ var I18N = {
           var d = waterData();
           d.days[today] = (d.days[today] === i) ? i - 1 : i;
           lsSet("coach_water", d);
+          if(typeof waterRemDrink === "function") waterRemDrink();
           if(d.days[today] >= d.goal) appToast(t("waterDone"));
           if(navigator.vibrate) navigator.vibrate(15);
           renderWater();
@@ -3202,7 +3745,7 @@ var I18N = {
     list.sort(function(a,b){ return a.date < b.date ? -1 : 1; });
     lsSet("coach_bodyweight", list.slice(-400));
     document.getElementById("bwInput").value = "";
-    appToast(t("bwSaved")); renderBodyWeight();
+    appToast(t("bwSaved")); renderBodyWeight(); renderProfile();
   });
 
   document.getElementById("todayStartBtn").addEventListener("click", function(){
@@ -3229,37 +3772,541 @@ var I18N = {
     list.sort(function(a,b){ return a.date < b.date ? -1 : 1; });
     lsSet("coach_bodyweight", list.slice(-400));
     document.getElementById("todayBwInput").value = "";
-    appToast(t("bwSaved")); renderBodyWeight(); renderTodayExtras();
+    appToast(t("bwSaved")); renderBodyWeight(); renderTodayExtras(); renderProfile();
   });
 
-  /* ----- profile ----- */
+  /* ----- profile: header, edit sheet, photo ----- */
+  var OPT_KEYS = {
+    experience:[["Complete beginner","optExp1"],["Some experience","optExp2"],["Training regularly","optExp3"]],
+    days:[["2 days","optDays1"],["3 days","optDays2"],["4 days","optDays3"],["5+ days","optDays4"]],
+    equipment:[["Full gym","optEquip1"],["Dumbbells at home","optEquip2"],["Resistance bands","optEquipBands"],["Bodyweight only","optEquip3"]]
+  };
+  function optLabel(id, en){
+    if(!en) return null;
+    if(id === "goal"){
+      var gi = goals.findIndex(function(g){ return g.t === en; });
+      return gi >= 0 ? t("goal" + (gi + 1) + "t") : en;
+    }
+    var pair = (OPT_KEYS[id] || []).filter(function(p){ return p[0] === en; })[0];
+    return pair ? t(pair[1]) : en;
+  }
+  function latestWeightKg(){
+    var list = lsGet("coach_bodyweight", []);
+    return list.length ? list[list.length - 1].kg : null;
+  }
+  function avatarHTML(pd, cls){
+    if(pd.photo) return '<img class="' + cls + '" src="' + pd.photo + '" alt="" />';
+    if(pd.name) return '<span class="' + cls + ' pf-initial" aria-hidden="true">' +
+      esc(pd.name.trim().charAt(0).toUpperCase()) + "</span>";
+    return '<img class="' + cls + '" src="' + motiAvatarSrc() + '" alt="" />';
+  }
   function renderProfile(){
-    var p = loadProfile(), a = (p && p.answers) || {};
-    function val(id){ var x = a[id]; return x && !x.skipped ? (x.key ? t(x.key) : x.text) : null; }
-    var rows = [[t("pfName"), val("name")], [t("pfGoal"), val("goal")], [t("pfLevel"), val("experience")]];
-    var host = document.getElementById("profileCard");
-    if(!p || !p.trail || !p.trail.length){
-      host.innerHTML = '<p class="empty-state">👋<br/>' + esc(t("pfNoProfile")) + "</p>" +
-        '<button class="btn btn-terra" type="button" data-open-moti>' + esc(t("pfStartMoti")) + "</button>";
-      var sb = host.querySelector('[data-open-moti]');
-      if(sb) sb.addEventListener('click', function(){ openMoti(null); });
-    } else {
-      host.innerHTML = rows.map(function(r){
+    var pd = profileData(), p = pd.raw, host = document.getElementById("profileCard");
+    if(!host) return;
+    var sub = [optLabel("goal", pd.goal), optLabel("experience", pd.level)]
+      .filter(Boolean).join(" · ") || t("pfNoProfile");
+    var wKg = latestWeightKg();
+    var chips = [
+      pd.days ? "📅 " + optLabel("days", pd.days) : null,
+      pd.equipment ? "🏋️ " + optLabel("equipment", pd.equipment) : null,
+      pd.heightCm ? "📏 " + pd.heightCm + " cm" : null,
+      wKg ? "⚖️ " + toDisplay(wKg) + " " + unit : null
+    ].filter(Boolean);
+    var rows = [
+      [t("pfName"), pd.name || null],
+      [t("pfGoal"), optLabel("goal", pd.goal)],
+      [t("pfLevel"), optLabel("experience", pd.level)],
+      [t("pfDays"), optLabel("days", pd.days)],
+      [t("pfEquipment"), optLabel("equipment", pd.equipment)],
+      [t("pfHeight"), pd.heightCm ? pd.heightCm + " cm" : null],
+      [t("pfWeight"), wKg ? toDisplay(wKg) + " " + unit : null]
+    ];
+    var subRec = subscriberData();
+    var subHTML = subRec ? '<h3 class="pf-summary-h">' + esc(t("subTitle")) + "</h3>" +
+      '<div class="pr-row"><span>' + esc(t("subTitle")) + "</span><b>" +
+        esc(subRec.source === "demo" ? t("subDemo") : t("subActive")) + "</b></div>" +
+      '<div class="pr-row"><span>' + esc(t("subCode")) + "</span><b>" +
+        esc(subRec.code || "—") + "</b></div>" +
+      '<div class="pr-row"><span>' + esc(t("subExpires")) + "</span><b>" +
+        esc(subRec.exp || t("subNoExpiry")) + "</b></div>" +
+      (subRec.updatedAt ? '<div class="pr-row"><span>' + esc(t("subUpdated")) +
+        "</span><b>" + esc(fmtDate(subRec.updatedAt)) + "</b></div>" : "") +
+      (subRec.note ? '<p class="invite-note"><b>' + esc(t("inviteNoteFrom")) +
+        "</b> " + esc(subRec.note) + "</p>" : "") +
+      '<button class="btn btn-line pf-moti-btn" type="button" id="pfLockBtn">' +
+        esc(t("subLock")) + "</button>" : "";
+    host.innerHTML =
+      '<div class="pf-head">' + avatarHTML(pd, "pf-avatar") +
+        '<div class="pf-head-txt"><b>' + esc(pd.name || t("pfYourName")) + "</b>" +
+        "<span>" + esc(sub) + "</span></div>" +
+        '<button class="btn btn-terra pf-edit-btn" type="button" id="pfEditBtn">' +
+          esc(t("pfEdit")) + "</button></div>" +
+      (chips.length ? '<div class="pf-chips">' + chips.map(function(c){
+          return '<span class="pf-chip">' + esc(c) + "</span>"; }).join("") + "</div>" : "") +
+      '<h3 class="pf-summary-h">' + esc(t("pfSummaryTitle")) + "</h3>" +
+      rows.map(function(r){
         return '<div class="pr-row"><span>' + esc(r[0]) + "</span><b>" +
           esc(r[1] || t("pfNotSet")) + "</b></div>";
-      }).join("");
-    }
+      }).join("") +
+      ((!p || !p.trail || !p.trail.length)
+        ? '<button class="btn btn-line pf-moti-btn" type="button" id="pfMotiBtn">' +
+            esc(t("pfStartMoti")) + "</button>" : "") + subHTML;
+    document.getElementById("pfEditBtn").addEventListener("click", function(){ openProfileEdit(); });
+    var mb = document.getElementById("pfMotiBtn");
+    if(mb) mb.addEventListener("click", function(){ openMoti(null); });
+    var lb = document.getElementById("pfLockBtn");
+    if(lb) lb.addEventListener("click", function(){ lockApp(); });
     document.querySelectorAll(".pf-lang button").forEach(function(b){
       b.classList.toggle("on", b.dataset.lang === LANG);
     });
+    renderWaterRemUI();
   }
+  function renderNamePrompt(){
+    var el = document.getElementById("namePrompt"); if(!el) return;
+    var dismissed = false;
+    try{ dismissed = localStorage.getItem("coach_name_prompt_dismissed") === "1"; }catch(e){}
+    el.hidden = !!profileData().name || dismissed;
+  }
+  (function wireNamePrompt(){
+    var btn = document.getElementById("namePromptBtn"),
+        x = document.getElementById("namePromptX");
+    if(btn) btn.addEventListener("click", function(){
+      showView("profile");
+      setTimeout(function(){ openProfileEdit(true); }, 80);
+    });
+    if(x) x.addEventListener("click", function(){
+      try{ localStorage.setItem("coach_name_prompt_dismissed", "1"); }catch(e){}
+      renderNamePrompt();
+    });
+  })();
+
+  var PHOTO_MAX_BYTES = 8 * 1024 * 1024, PHOTO_MAX_CHARS = 180000;
+  function validatePhotoFile(file){
+    if(!file) return null;
+    if(file.type && file.type.indexOf("image/") !== 0) return "pfPhotoBadType";
+    if(file.size > PHOTO_MAX_BYTES) return "pfPhotoTooBig";
+    return null;
+  }
+  function processPhotoFile(file, done){
+    var err = validatePhotoFile(file);
+    if(err){ done(null, err); return; }
+    var reader = new FileReader();
+    reader.onerror = function(){ done(null, "pfPhotoBadType"); };
+    reader.onload = function(){
+      var raw = String(reader.result || ""), settled = false;
+      function finish(url, e){ if(!settled){ settled = true; done(url, e); } }
+      var img = new Image();
+      var timer = setTimeout(function(){
+        /* decode never fired (odd format / test env): accept only if already small */
+        if(raw.length <= PHOTO_MAX_CHARS) finish(raw, null);
+        else finish(null, "pfPhotoTooBig");
+      }, 1500);
+      img.onerror = function(){ clearTimeout(timer); finish(null, "pfPhotoBadType"); };
+      img.onload = function(){
+        clearTimeout(timer);
+        try{
+          [256, 160].forEach(function(size, i){
+            if(settled) return;
+            var c = document.createElement("canvas");
+            c.width = size; c.height = size;
+            var ctx = c.getContext("2d");
+            if(!ctx) throw new Error("no canvas");
+            var side = Math.min(img.naturalWidth || img.width, img.naturalHeight || img.height);
+            ctx.drawImage(img,
+              ((img.naturalWidth || img.width) - side) / 2,
+              ((img.naturalHeight || img.height) - side) / 2,
+              side, side, 0, 0, size, size);
+            var url = c.toDataURL("image/jpeg", i === 0 ? 0.82 : 0.7);
+            if(url.length <= PHOTO_MAX_CHARS) finish(url, null);
+            else if(i === 1) finish(null, "pfPhotoTooBig");
+          });
+        }catch(e){
+          if(raw.length <= PHOTO_MAX_CHARS) finish(raw, null);
+          else finish(null, "pfPhotoTooBig");
+        }
+      };
+      img.src = raw;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function openProfileEdit(focusName){
+    var pd = profileData();
+    var state = {
+      photo: pd.photo || "", unit: unit, lang: LANG,
+      theme: document.documentElement.dataset.theme === "dark" ? "dark" : "light",
+      gender: motiGender
+    };
+    openSheet(function(body){
+      sheetHead(body, t("pfEditTitle"), t("pfEditSub"));
+      var form = document.createElement("div"); form.className = "pf-form";
+      body.appendChild(form);
+      function field(labelKey, control){
+        var wrap = document.createElement("label"); wrap.className = "pf-field";
+        var lab = document.createElement("span"); lab.textContent = t(labelKey);
+        wrap.appendChild(lab); wrap.appendChild(control); form.appendChild(wrap);
+        return control;
+      }
+      function textInput(value, ph, type){
+        var i = document.createElement("input");
+        i.className = "sheet-input"; i.type = type || "text";
+        i.value = value == null ? "" : value;
+        if(ph) i.placeholder = ph;
+        return i;
+      }
+      function selectInput(options, value){
+        var s = document.createElement("select"); s.className = "sheet-input pf-select";
+        var empty = document.createElement("option");
+        empty.value = ""; empty.textContent = t("pfNotSet"); s.appendChild(empty);
+        options.forEach(function(o){
+          var op = document.createElement("option");
+          op.value = o[0]; op.textContent = o[1]; s.appendChild(op);
+        });
+        s.value = value || "";
+        return s;
+      }
+      function segmented(options, value, onPick){
+        var row = document.createElement("div"); row.className = "pf-seg";
+        options.forEach(function(o){
+          var b = document.createElement("button"); b.type = "button";
+          b.className = "pf-seg-btn" + (o[0] === value ? " on" : "");
+          b.dataset.val = o[0];
+          if(o[2]) b.innerHTML = '<img src="' + o[2] + '" alt="" />' + esc(o[1]);
+          else b.textContent = o[1];
+          b.addEventListener("click", function(){
+            row.querySelectorAll(".pf-seg-btn").forEach(function(x){
+              x.classList.toggle("on", x === b); });
+            onPick(o[0]);
+          });
+          row.appendChild(b);
+        });
+        return row;
+      }
+      /* photo */
+      var photoWrap = document.createElement("div"); photoWrap.className = "pf-photo-row";
+      var preview = document.createElement("div"); preview.className = "pf-photo-preview";
+      function paintPreview(){
+        preview.innerHTML = avatarHTML(
+          {photo: state.photo, name: nameInput.value.trim()}, "pf-avatar pf-avatar-lg");
+      }
+      var photoBtns = document.createElement("div"); photoBtns.className = "pf-photo-btns";
+      var upBtn = document.createElement("button"); upBtn.type = "button";
+      upBtn.className = "btn btn-line"; upBtn.textContent = t("pfPhotoUpload");
+      var rmBtn = document.createElement("button"); rmBtn.type = "button";
+      rmBtn.className = "btn btn-line danger"; rmBtn.textContent = t("pfPhotoRemove");
+      var fileInput = document.createElement("input");
+      fileInput.type = "file"; fileInput.accept = "image/*";
+      fileInput.className = "pf-file"; fileInput.id = "pfPhotoInput";
+      fileInput.setAttribute("aria-label", t("pfPhoto"));
+      upBtn.addEventListener("click", function(){ fileInput.click(); });
+      rmBtn.addEventListener("click", function(){
+        state.photo = ""; rmBtn.hidden = true; paintPreview();
+      });
+      fileInput.addEventListener("change", function(){
+        var file = fileInput.files && fileInput.files[0];
+        if(!file) return;
+        processPhotoFile(file, function(url, errKey){
+          if(errKey){ appToast(t(errKey)); return; }
+          state.photo = url; rmBtn.hidden = false; paintPreview();
+        });
+        fileInput.value = "";
+      });
+      rmBtn.hidden = !state.photo;
+      photoBtns.appendChild(upBtn); photoBtns.appendChild(rmBtn);
+      var photoHint = document.createElement("p");
+      photoHint.className = "tool-note"; photoHint.textContent = t("pfPhotoHint");
+      photoBtns.appendChild(photoHint);
+      photoWrap.appendChild(preview); photoWrap.appendChild(photoBtns);
+      photoWrap.appendChild(fileInput);
+      var photoLabel = document.createElement("p");
+      photoLabel.className = "sheet-label"; photoLabel.textContent = t("pfPhoto");
+      form.appendChild(photoLabel); form.appendChild(photoWrap);
+
+      var nameInput = field("pfYourName", textInput(pd.name, t("pfNamePh")));
+      nameInput.maxLength = 60; nameInput.autocomplete = "name"; nameInput.id = "pfNameInput";
+      nameInput.addEventListener("input", paintPreview);
+      paintPreview();
+      var goalSel = field("pfGoal", selectInput(
+        goals.map(function(g, i){ return [g.t, t("goal" + (i + 1) + "t")]; }), pd.goal));
+      goalSel.id = "pfGoalSelect";
+      var levelSel = field("pfLevel", selectInput(
+        OPT_KEYS.experience.map(function(p){ return [p[0], t(p[1])]; }), pd.level));
+      var daysSel = field("pfDays", selectInput(
+        OPT_KEYS.days.map(function(p){ return [p[0], t(p[1])]; }), pd.days));
+      var equipSel = field("pfEquipment", selectInput(
+        OPT_KEYS.equipment.map(function(p){ return [p[0], t(p[1])]; }), pd.equipment));
+      var heightInput = field("pfHeight", textInput(pd.heightCm, t("pfHeightPh"), "number"));
+      heightInput.inputMode = "numeric"; heightInput.min = "100"; heightInput.max = "250";
+      var wKg = latestWeightKg();
+      var weightInput = field("pfWeight",
+        textInput(wKg ? toDisplay(wKg) : "", unit, "number"));
+      weightInput.inputMode = "decimal"; weightInput.step = "0.1"; weightInput.min = "0";
+      weightInput.id = "pfWeightInput";
+      field("pfUnits", segmented([["kg","kg"],["lb","lb"]], state.unit, function(u){
+        var v = parseFloat(weightInput.value);
+        if(v > 0 && u !== state.unit){
+          weightInput.value = Math.round((u === "lb" ? v * 2.20462 : v / 2.20462) * 10) / 10;
+        }
+        state.unit = u; weightInput.placeholder = u;
+      }));
+      field("pfLanguage", segmented(
+        [["en","EN"],["es","ES"],["fr","FR"],["pt","PT"]], state.lang,
+        function(l){ state.lang = l; }));
+      field("pfTheme", segmented(
+        [["light", t("pfThemeLight")], ["dark", t("pfThemeDark")]], state.theme,
+        function(th){ state.theme = th; }));
+      field("pfGuide", segmented(
+        [["female", t("gGenderFemale"), "images/moti.jpg"],
+         ["male", t("gGenderMale"), "images/moti-male.jpg"]], state.gender,
+        function(g){ state.gender = g; }));
+
+      var actions = document.createElement("div"); actions.className = "sheet-actions";
+      var cancel = document.createElement("button"); cancel.type = "button";
+      cancel.className = "btn btn-line tool-btn"; cancel.textContent = t("cancelBtn");
+      cancel.addEventListener("click", closeSheet);
+      var save = document.createElement("button"); save.type = "button";
+      save.className = "btn btn-terra tool-btn"; save.id = "pfSaveBtn";
+      save.textContent = t("pfSave");
+      save.addEventListener("click", function(){
+        var height = heightInput.value.trim() === "" ? null
+          : Math.round(parseFloat(heightInput.value));
+        if(height !== null && (!height || height < 100 || height > 250)){
+          appToast(t("pfInvalidHeight")); heightInput.focus(); return;
+        }
+        var wVal = weightInput.value.trim() === "" ? null : parseFloat(weightInput.value);
+        var wKgNew = wVal === null ? null
+          : (state.unit === "lb" ? wVal / 2.20462 : wVal);
+        if(wVal !== null && (!wKgNew || wKgNew < 20 || wKgNew > 500)){
+          appToast(t("pfInvalidWeight")); weightInput.focus(); return;
+        }
+        saveProfileData({
+          name: nameInput.value.trim().slice(0, 60),
+          goal: goalSel.value || "", level: levelSel.value || "",
+          days: daysSel.value || "", equipment: equipSel.value || "",
+          heightCm: height, photo: state.photo
+        });
+        if(wKgNew !== null){
+          var list = lsGet("coach_bodyweight", []), today = dayKey(new Date());
+          list = list.filter(function(x){ return x.date !== today; });
+          list.push({date: today, kg: Math.round(wKgNew * 100) / 100});
+          list.sort(function(a, b){ return a.date < b.date ? -1 : 1; });
+          lsSet("coach_bodyweight", list.slice(-400));
+        }
+        if(state.unit !== unit){ unit = state.unit; lsSet("coach_unit", unit); }
+        if(state.theme !== document.documentElement.dataset.theme){
+          document.documentElement.dataset.theme = state.theme;
+          try{ localStorage.setItem("coach_theme", state.theme); }catch(e){}
+          paintTheme();
+        }
+        setMotiGender(state.gender);
+        closeSheet();
+        if(state.lang !== LANG) applyLang(state.lang);
+        renderApp();
+        appToast(t("pfSaved"));
+        if(navigator.vibrate) navigator.vibrate(30);
+      });
+      actions.appendChild(cancel); actions.appendChild(save);
+      body.appendChild(actions);
+      if(focusName) setTimeout(function(){ nameInput.focus(); }, 380);
+    });
+  }
+
+  /* ----- water reminders (notifications) ----- */
+  function waterRemSettings(){
+    var s = lsGet("coach_water_reminders", null) || {};
+    return {
+      enabled: !!s.enabled,
+      intervalH: [1,2,3].indexOf(s.intervalH) >= 0 ? s.intervalH : 2,
+      quietStart: /^\d{2}:\d{2}$/.test(s.quietStart || "") ? s.quietStart : "23:00",
+      quietEnd: /^\d{2}:\d{2}$/.test(s.quietEnd || "") ? s.quietEnd : "08:00",
+      lastNotifiedAt: s.lastNotifiedAt || 0,
+      lastDay: s.lastDay || ""
+    };
+  }
+  function saveWaterRem(patch){
+    var s = Object.assign(waterRemSettings(), patch);
+    lsSet("coach_water_reminders", s);
+    return s;
+  }
+  function inQuietHours(now, start, end){
+    if(start === end) return false;
+    var cur = pad(now.getHours()) + ":" + pad(now.getMinutes());
+    return start < end ? (cur >= start && cur < end)
+                       : (cur >= start || cur < end);
+  }
+  function waterGoalReached(){
+    var d = waterData();
+    return (d.days[dayKey(new Date())] || 0) >= (d.goal || 8);
+  }
+  function waterRemDue(now){
+    now = now || new Date();
+    var s = waterRemSettings();
+    if(!s.enabled) return false;
+    if(!("Notification" in window) || Notification.permission !== "granted") return false;
+    if(inQuietHours(now, s.quietStart, s.quietEnd)) return false;
+    if(waterGoalReached()) return false;
+    if(s.lastDay !== dayKey(now)) return true; /* new day: first gentle nudge */
+    return now.getTime() - s.lastNotifiedAt >= s.intervalH * 3600000;
+  }
+  function showWaterNotification(test){
+    if(!("Notification" in window) || Notification.permission !== "granted")
+      return Promise.resolve(false);
+    var title = test ? t("wrTestTitle") : t("wrNotifTitle");
+    var opts = {
+      body: test ? t("wrTestBody") : t("wrNotifBody"),
+      icon: "icons/icon-192.png", badge: "icons/icon-192.png",
+      tag: "coach-water", renotify: true, vibrate: [80, 40, 80],
+      data: {url: "./#today"}
+    };
+    function fallback(){
+      try{ new Notification(title, opts); return true; }catch(e){ return false; }
+    }
+    if("serviceWorker" in navigator && navigator.serviceWorker.ready){
+      return navigator.serviceWorker.ready.then(function(reg){
+        return reg.showNotification(title, opts).then(function(){ return true; });
+      }).catch(fallback);
+    }
+    return Promise.resolve(fallback());
+  }
+  function checkWaterReminder(){
+    var now = new Date();
+    if(!waterRemDue(now)) return false;
+    saveWaterRem({lastNotifiedAt: now.getTime(), lastDay: dayKey(now)});
+    showWaterNotification(false);
+    renderWaterRemUI();
+    return true;
+  }
+  function waterRemDrink(){
+    var s = waterRemSettings();
+    if(s.enabled)
+      saveWaterRem({lastNotifiedAt: Date.now(), lastDay: dayKey(new Date())});
+  }
+  function setWaterReminders(on, done){
+    if(!on){
+      saveWaterRem({enabled: false});
+      appToast(t("wrOff")); renderWaterRemUI();
+      if(done) done(false);
+      return;
+    }
+    if(!("Notification" in window)){
+      appToast(t("wrUnsupported")); renderWaterRemUI(true);
+      if(done) done(false);
+      return;
+    }
+    Notification.requestPermission().then(function(perm){
+      if(perm === "granted"){
+        saveWaterRem({enabled: true, lastNotifiedAt: Date.now(),
+                      lastDay: dayKey(new Date())});
+        appToast(t("wrOn"));
+      } else {
+        saveWaterRem({enabled: false});
+        appToast(t("wrDenied"));
+      }
+      renderWaterRemUI(perm !== "granted");
+      if(done) done(perm === "granted");
+    }).catch(function(){
+      saveWaterRem({enabled: false});
+      appToast(t("wrDenied")); renderWaterRemUI(true);
+      if(done) done(false);
+    });
+  }
+  function waterRemStatus(s){
+    if(s.enabled && waterGoalReached()) return t("wrGoalDone");
+    if(s.enabled) return t("wrStatusOn").replace("{n}", s.intervalH)
+      .replace("{from}", s.quietStart).replace("{to}", s.quietEnd);
+    return t("wrStatusOff");
+  }
+  function renderWaterRemUI(showHelp){
+    var s = waterRemSettings();
+    /* Today compact row */
+    var todayHost = document.getElementById("todayWaterRem");
+    if(todayHost){
+      todayHost.innerHTML =
+        '<label class="wr-switch-row"><span>🔔 ' + esc(t("wrToggle")) +
+        ' <small>' + esc(s.enabled
+            ? t("wrStatusOn").replace("{n}", s.intervalH)
+                .replace("{from}", s.quietStart).replace("{to}", s.quietEnd)
+            : t("wrStatusOff")) + "</small></span>" +
+        '<span class="wr-switch"><input type="checkbox" id="todayWrToggle"' +
+          (s.enabled ? " checked" : "") + ' aria-label="' + esc(t("wrToggle")) +
+          '" /><i aria-hidden="true"></i></span></label>';
+      document.getElementById("todayWrToggle").addEventListener("change", function(){
+        setWaterReminders(this.checked);
+      });
+    }
+    /* Profile full controls */
+    var host = document.getElementById("waterRemCard");
+    if(!host) return;
+    var perm = ("Notification" in window) ? Notification.permission : "unsupported";
+    host.innerHTML =
+      "<h3>" + esc(t("wrTitle")) + "</h3>" +
+      '<p class="tool-sub">' + esc(t("wrSub")) + "</p>" +
+      '<label class="wr-switch-row"><span>' + esc(t("wrToggle")) + "</span>" +
+      '<span class="wr-switch"><input type="checkbox" id="wrToggle"' +
+        (s.enabled ? " checked" : "") + ' aria-label="' + esc(t("wrToggle")) +
+        '" /><i aria-hidden="true"></i></span></label>' +
+      '<p class="sheet-label">' + esc(t("wrEvery")) + "</p>" +
+      '<div class="pf-seg" id="wrInterval">' + [1,2,3].map(function(h){
+          return '<button type="button" class="pf-seg-btn' +
+            (s.intervalH === h ? " on" : "") + '" data-h="' + h + '">' + h + "h</button>";
+        }).join("") + "</div>" +
+      '<p class="sheet-label">' + esc(t("wrQuiet")) + "</p>" +
+      '<div class="wr-quiet">' +
+        '<label><span>' + esc(t("wrQuietFrom")) + '</span>' +
+          '<input type="time" id="wrQuietStart" class="sheet-input" value="' + s.quietStart + '" /></label>' +
+        '<label><span>' + esc(t("wrQuietTo")) + '</span>' +
+          '<input type="time" id="wrQuietEnd" class="sheet-input" value="' + s.quietEnd + '" /></label>' +
+      "</div>" +
+      '<p class="tool-sub wr-status" id="wrStatus">' + esc(waterRemStatus(s)) + "</p>" +
+      ((showHelp || perm === "denied" || perm === "unsupported")
+        ? '<p class="wr-help" role="alert">' +
+            esc(perm === "unsupported" ? t("wrUnsupported") : t("wrDenied")) + "</p>" : "") +
+      '<button class="btn btn-line tool-btn wr-test" type="button" id="wrTestBtn">' +
+        esc(t("wrTest")) + "</button>" +
+      '<p class="tool-note">' + esc(t("wrNote")) + "</p>";
+    document.getElementById("wrToggle").addEventListener("change", function(){
+      setWaterReminders(this.checked);
+    });
+    host.querySelectorAll("#wrInterval .pf-seg-btn").forEach(function(b){
+      b.addEventListener("click", function(){
+        saveWaterRem({intervalH: parseInt(b.dataset.h, 10)});
+        renderWaterRemUI();
+      });
+    });
+    [["wrQuietStart","quietStart"],["wrQuietEnd","quietEnd"]].forEach(function(pair){
+      document.getElementById(pair[0]).addEventListener("change", function(){
+        if(/^\d{2}:\d{2}$/.test(this.value)){
+          var patch = {}; patch[pair[1]] = this.value;
+          saveWaterRem(patch);
+          var st = document.getElementById("wrStatus");
+          if(st) st.textContent = waterRemStatus(waterRemSettings());
+        }
+      });
+    });
+    document.getElementById("wrTestBtn").addEventListener("click", function(){
+      if(!("Notification" in window)){ appToast(t("wrUnsupported")); renderWaterRemUI(true); return; }
+      if(Notification.permission !== "granted"){
+        appToast(t("wrEnableFirst")); renderWaterRemUI(true); return;
+      }
+      showWaterNotification(true);
+    });
+  }
+  (function startWaterReminders(){
+    setInterval(checkWaterReminder, 60000);
+    document.addEventListener("visibilitychange", function(){
+      if(document.visibilityState === "visible") checkWaterReminder();
+    });
+    window.addEventListener("focus", checkWaterReminder);
+    setTimeout(checkWaterReminder, 4000);
+  })();
+
   document.getElementById("pfThemeBtn").addEventListener("click", function(){
     document.getElementById("themeToggle").click();
   });
   document.getElementById("pfInstallBtn").addEventListener("click", promptInstall);
   document.getElementById("pfExportBtn").addEventListener("click", function(){
     var data = {};
-    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_unit","coach_schedule","coach_custom_muscles","coach_custom_exercises"]
+    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_unit","coach_schedule","coach_custom_muscles","coach_custom_exercises","coach_water_reminders","coach_subscriber","coach_clients"]
       .forEach(function(k){ data[k] = lsGet(k, null); });
     var blob = new Blob([JSON.stringify(data, null, 2)], {type:"application/json"});
     var a = document.createElement("a");
@@ -3269,11 +4316,499 @@ var I18N = {
   });
   document.getElementById("pfClearBtn").addEventListener("click", function(){
     if(!confirm(t("pfClearConfirm"))) return;
-    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_draft","coach_schedule","coach_custom_muscles","coach_custom_exercises"]
+    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_draft","coach_schedule","coach_custom_muscles","coach_custom_exercises","coach_water_reminders","coach_name_prompt_dismissed","coach_subscriber","coach_clients"]
       .forEach(function(k){ try{ localStorage.removeItem(k); }catch(e){} });
     session = {exercises:[]}; selectedMuscle = null;
+    gAnswers = {}; gTrail = []; selected = null; gDone = false; gStarted = false;
     renderApp(); renderToday(); appToast(t("pfCleared"));
   });
+
+  /* ----- subscriber lock, invite packages, coach/admin mode -----
+     Honest design: no server/accounts. The invite link itself carries
+     the client code + schedule (checksummed). Plain codes only unlock
+     the demo code or a code already imported on this device. */
+  var coachSession = false;
+  try{ coachSession = sessionStorage.getItem("coach_admin") === "1"; }catch(e){}
+  function subscriberData(){ return lsGet("coach_subscriber", null); }
+  function saveSubscriber(patch){
+    var s = Object.assign({}, subscriberData() || {}, patch);
+    lsSet("coach_subscriber", s);
+    return s;
+  }
+  function inviteChecksum(str){
+    var h = 5381;
+    for(var i = 0; i < str.length; i++)
+      h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  function b64urlEncode(str){
+    var bytes;
+    if(window.TextEncoder) bytes = new TextEncoder().encode(str);
+    else {
+      var bin = unescape(encodeURIComponent(str));
+      bytes = new Uint8Array(bin.length);
+      for(var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    }
+    var bin2 = "";
+    bytes.forEach(function(b){ bin2 += String.fromCharCode(b); });
+    return btoa(bin2).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  function b64urlDecode(str){
+    var b64 = str.replace(/-/g, "+").replace(/_/g, "/");
+    while(b64.length % 4) b64 += "=";
+    var bin = atob(b64), bytes = new Uint8Array(bin.length);
+    for(var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    if(window.TextDecoder) return new TextDecoder().decode(bytes);
+    return decodeURIComponent(escape(bin));
+  }
+  function encodeInvite(payload){
+    var body = Object.assign({}, payload);
+    delete body.k;
+    body.k = inviteChecksum(JSON.stringify(body) + "|THECOACH");
+    return b64urlEncode(JSON.stringify(body));
+  }
+  function decodeInvite(text){
+    try{
+      var raw = String(text || "").trim();
+      var m = raw.match(/invite=([A-Za-z0-9\-_]+)/) ||
+              raw.match(/COACH-INVITE:([A-Za-z0-9\-_]+)/);
+      var token = m ? m[1] : (/^[A-Za-z0-9\-_]{40,}$/.test(raw) ? raw : null);
+      if(!token) return null;
+      var payload = JSON.parse(b64urlDecode(token));
+      if(!payload || payload.v !== 1 || !payload.c || !payload.n) return null;
+      var body = Object.assign({}, payload), k = body.k;
+      delete body.k;
+      if(k !== inviteChecksum(JSON.stringify(body) + "|THECOACH")) return null;
+      return payload;
+    }catch(e){ return null; }
+  }
+  function inviteExpired(exp){
+    return !!exp && dayKey(new Date()) > exp;
+  }
+  function fmtDate(ts){
+    try{ return new Date(ts).toLocaleDateString(LANG); }
+    catch(e){ return new Date(ts).toISOString().slice(0, 10); }
+  }
+  function scheduleSummaryHTML(sched){
+    return DAYS.map(function(d){
+      var ids = (sched && sched[d]) || [];
+      var names = ids.map(function(id){
+        var m = muscleById(id);
+        return m ? m.emoji + " " + muscleName(m) : null;
+      }).filter(Boolean);
+      return '<div class="pr-row"><span>' + esc(t(DAY_KEYS[d])) + "</span><b>" +
+        esc(names.length ? names.join(" · ") : t("schedRest")) + "</b></div>";
+    }).join("");
+  }
+  function importInvite(payload){
+    if(inviteExpired(payload.exp)){
+      showLock(t("lockExpired"));
+      return false;
+    }
+    var prev = subscriberData();
+    var isUpdate = !!(prev && prev.code === payload.c &&
+      (payload.u || 0) > (prev.updatedAt || 0));
+    var sched = {};
+    DAYS.forEach(function(d){
+      sched[d] = ((payload.s || {})[d] || []).filter(function(id){
+        return MUSCLES.some(function(m){ return m.id === id; });
+      });
+    });
+    lsSet("coach_schedule", sched);
+    saveProfileData({
+      name: payload.n, goal: payload.g || "", level: payload.l || "",
+      days: payload.d || ""
+    });
+    saveSubscriber({
+      name: payload.n, code: payload.c, exp: payload.exp || "",
+      note: payload.note || "", updatedAt: payload.u || Date.now(),
+      unlocked: true, source: "invite"
+    });
+    hideLock();
+    renderApp();
+    openSheet(function(body){
+      sheetHead(body,
+        isUpdate ? t("inviteUpdatedT") : t("inviteWelcomeT"),
+        t("inviteWelcomeP").replace("{name}", payload.n));
+      if(payload.note){
+        var note = document.createElement("p"); note.className = "invite-note";
+        note.innerHTML = "<b>" + esc(t("inviteNoteFrom")) + "</b> " + esc(payload.note);
+        body.appendChild(note);
+      }
+      var h = document.createElement("p"); h.className = "sheet-label";
+      h.textContent = t("inviteWeek"); body.appendChild(h);
+      var list = document.createElement("div");
+      list.innerHTML = scheduleSummaryHTML(sched);
+      body.appendChild(list);
+      if(payload.exp){
+        var ex = document.createElement("p"); ex.className = "tool-note";
+        ex.textContent = t("inviteExpires").replace("{date}", payload.exp);
+        body.appendChild(ex);
+      }
+      var start = document.createElement("button"); start.type = "button";
+      start.className = "btn btn-terra tool-btn sheet-save";
+      start.textContent = t("inviteStart");
+      start.addEventListener("click", function(){ closeSheet(); showView("today"); });
+      body.appendChild(start);
+    });
+    return true;
+  }
+  function tryInviteFromHash(){
+    var m = (location.hash || "").match(/invite=([A-Za-z0-9\-_]+)/);
+    if(!m) return false;
+    var payload = decodeInvite(m[1]);
+    try{ history.replaceState(null, "", location.pathname + location.search + "#today"); }
+    catch(e){ location.hash = "today"; }
+    if(!payload){ showLock(t("inviteInvalid")); return true; }
+    importInvite(payload);
+    return true;
+  }
+  var lockAttempts = 0;
+  function showLock(errorMsg){
+    var el = document.getElementById("lockScreen");
+    if(!el) return;
+    el.hidden = false;
+    document.body.classList.add("locked");
+    var err = document.getElementById("lockError");
+    if(err) err.textContent = errorMsg || "";
+    var hint = document.getElementById("lockAttempts");
+    if(hint) hint.hidden = lockAttempts < 3;
+  }
+  function hideLock(){
+    var el = document.getElementById("lockScreen");
+    if(el) el.hidden = true;
+    document.body.classList.remove("locked");
+  }
+  function lockApp(){
+    saveSubscriber({unlocked: false});
+    coachSession = false;
+    try{ sessionStorage.removeItem("coach_admin"); }catch(e){}
+    showLock("");
+  }
+  function isUnlocked(){
+    if(coachSession) return true;
+    var s = subscriberData();
+    return !!(s && s.unlocked && !inviteExpired(s.exp));
+  }
+  function tryUnlock(raw){
+    var text = String(raw || "").trim();
+    if(!text) return false;
+    var payload = decodeInvite(text);
+    if(payload) return importInvite(payload);
+    var code = text.toUpperCase().replace(/\s+/g, "");
+    var s = subscriberData();
+    if(CONFIG.demoCode && code === String(CONFIG.demoCode).toUpperCase()){
+      saveSubscriber({name: profileData().name || "Demo", code: code,
+        exp: "", unlocked: true, source: "demo",
+        updatedAt: (s && s.updatedAt) || Date.now()});
+      hideLock(); renderApp();
+      return true;
+    }
+    if(s && s.code && code === String(s.code).toUpperCase()){
+      if(inviteExpired(s.exp)){ showLock(t("lockExpired")); return false; }
+      saveSubscriber({unlocked: true});
+      hideLock(); renderApp();
+      return true;
+    }
+    lockAttempts++;
+    showLock(t("lockWrong"));
+    return false;
+  }
+  (function wireLock(){
+    var btn = document.getElementById("lockBtn"),
+        input = document.getElementById("lockInput"),
+        coach = document.getElementById("lockCoachBtn");
+    if(btn) btn.addEventListener("click", function(){
+      btn.disabled = true;
+      setTimeout(function(){ btn.disabled = false; tryUnlock(input.value); }, 350);
+    });
+    if(input) input.addEventListener("keydown", function(e){
+      if(e.key === "Enter") btn.click();
+    });
+    if(coach) coach.addEventListener("click", openCoachPin);
+    var pfCoach = document.getElementById("pfCoachBtn");
+    if(pfCoach) pfCoach.addEventListener("click", function(){
+      if(coachSession) openCoachAdmin(); else openCoachPin();
+    });
+  })();
+  window.addEventListener("hashchange", function(){ tryInviteFromHash(); });
+
+  /* ----- coach/admin mode (Dahlia) ----- */
+  function genClientCode(){
+    var chars = "ABCDEFGHJKMNPQRSTUVWXYZ23456789", out = "";
+    var buf = new Uint8Array(6);
+    if(window.crypto && crypto.getRandomValues) crypto.getRandomValues(buf);
+    else for(var i = 0; i < 6; i++) buf[i] = Math.floor(Math.random() * 256);
+    buf.forEach(function(b){ out += chars[b % chars.length]; });
+    return "DAHLIA-" + out;
+  }
+  function coachClients(){ return lsGet("coach_clients", []); }
+  function openCoachPin(){
+    openSheet(function(body){
+      sheetHead(body, t("coachPinTitle"), t("coachPinSub"));
+      var input = document.createElement("input");
+      input.className = "sheet-input"; input.type = "password";
+      input.inputMode = "numeric"; input.autocomplete = "off";
+      input.placeholder = t("coachPinPh"); input.id = "coachPinInput";
+      body.appendChild(input);
+      var err = document.createElement("p"); err.className = "lead-error";
+      err.setAttribute("role", "alert"); body.appendChild(err);
+      var btn = document.createElement("button"); btn.type = "button";
+      btn.className = "btn btn-terra tool-btn sheet-save";
+      btn.textContent = t("coachMode");
+      btn.addEventListener("click", function(){
+        if(input.value === String(CONFIG.coachPin || "0000")){
+          coachSession = true;
+          try{ sessionStorage.setItem("coach_admin", "1"); }catch(e){}
+          hideLock();
+          openCoachAdmin();
+        } else err.textContent = t("coachPinWrong");
+      });
+      input.addEventListener("keydown", function(e){
+        if(e.key === "Enter") btn.click();
+      });
+      body.appendChild(btn);
+    });
+  }
+  var adminState = null;
+  function blankAdmin(){
+    var sched = {}; DAYS.forEach(function(d){ sched[d] = []; });
+    return {editingId: null, code: genClientCode(), schedule: sched};
+  }
+  function openCoachAdmin(){
+    if(!adminState) adminState = blankAdmin();
+    openSheet(function(body){
+      sheetHead(body, t("coachTitle"), t("coachSub"));
+      var listH = document.createElement("p"); listH.className = "sheet-label";
+      listH.textContent = t("coachClients"); body.appendChild(listH);
+      var list = document.createElement("div"); list.id = "coachClientList";
+      body.appendChild(list);
+      function paintList(){
+        var clients = coachClients();
+        list.innerHTML = clients.length ? "" :
+          '<p class="tool-sub">' + esc(t("coachNoClients")) + "</p>";
+        clients.forEach(function(c){
+          var row = document.createElement("div"); row.className = "coach-client-row";
+          row.innerHTML = "<div><b>" + esc(c.name) + "</b><small>" + esc(c.code) +
+            " · " + esc(t("coachUpdated").replace("{date}", fmtDate(c.updatedAt))) +
+            "</small></div>";
+          var edit = document.createElement("button"); edit.type = "button";
+          edit.className = "mini-btn"; edit.textContent = t("coachEdit");
+          edit.addEventListener("click", function(){ loadClient(c); });
+          var del = document.createElement("button"); del.type = "button";
+          del.className = "mini-btn danger"; del.textContent = t("coachDelete");
+          del.addEventListener("click", function(){
+            if(!confirm(t("coachDeleteConfirm"))) return;
+            lsSet("coach_clients", coachClients().filter(function(x){ return x.id !== c.id; }));
+            paintList();
+          });
+          row.appendChild(edit); row.appendChild(del);
+          list.appendChild(row);
+        });
+      }
+      var newBtn = document.createElement("button"); newBtn.type = "button";
+      newBtn.className = "btn btn-line tool-btn coach-new";
+      newBtn.textContent = t("coachNew");
+      body.appendChild(newBtn);
+
+      var form = document.createElement("div"); form.className = "pf-form coach-form";
+      body.appendChild(form);
+      function field(label, control){
+        var wrap = document.createElement("label"); wrap.className = "pf-field";
+        var lab = document.createElement("span"); lab.textContent = label;
+        wrap.appendChild(lab); wrap.appendChild(control); form.appendChild(wrap);
+        return control;
+      }
+      function selectInput(options){
+        var s = document.createElement("select"); s.className = "sheet-input pf-select";
+        var empty = document.createElement("option");
+        empty.value = ""; empty.textContent = t("pfNotSet"); s.appendChild(empty);
+        options.forEach(function(o){
+          var op = document.createElement("option");
+          op.value = o[0]; op.textContent = o[1]; s.appendChild(op);
+        });
+        return s;
+      }
+      var nameInput = document.createElement("input");
+      nameInput.className = "sheet-input"; nameInput.id = "coachNameInput";
+      nameInput.maxLength = 60;
+      field(t("coachClientName"), nameInput);
+      var codeRow = document.createElement("div"); codeRow.className = "coach-code-row";
+      var codeInput = document.createElement("input");
+      codeInput.className = "sheet-input"; codeInput.readOnly = true;
+      codeInput.id = "coachCodeInput"; codeInput.value = adminState.code;
+      var regen = document.createElement("button"); regen.type = "button";
+      regen.className = "btn btn-line"; regen.textContent = t("coachRegen");
+      regen.addEventListener("click", function(){
+        if(adminState.editingId) return; /* edit keeps the same code */
+        adminState.code = genClientCode();
+        codeInput.value = adminState.code;
+      });
+      codeRow.appendChild(codeInput); codeRow.appendChild(regen);
+      field(t("coachCode"), codeRow);
+      var goalSel = field(t("pfGoal"), selectInput(
+        goals.map(function(g, i){ return [g.t, t("goal" + (i + 1) + "t")]; })));
+      var levelSel = field(t("pfLevel"), selectInput(
+        OPT_KEYS.experience.map(function(p){ return [p[0], t(p[1])]; })));
+      var daysSel = field(t("pfDays"), selectInput(
+        OPT_KEYS.days.map(function(p){ return [p[0], t(p[1])]; })));
+      var noteInput = document.createElement("textarea");
+      noteInput.className = "sheet-input coach-note"; noteInput.rows = 2;
+      noteInput.maxLength = 240; noteInput.placeholder = t("coachNotePh");
+      field(t("coachNote"), noteInput);
+      var expInput = document.createElement("input");
+      expInput.className = "sheet-input"; expInput.type = "date";
+      field(t("coachExpiry"), expInput);
+
+      var schedH = document.createElement("p"); schedH.className = "sheet-label";
+      schedH.textContent = t("coachSchedule"); form.appendChild(schedH);
+      var schedHost = document.createElement("div"); schedHost.className = "coach-sched";
+      form.appendChild(schedHost);
+      function paintSchedule(){
+        schedHost.innerHTML = "";
+        DAYS.forEach(function(d){
+          var row = document.createElement("div"); row.className = "coach-day";
+          var lab = document.createElement("b"); lab.textContent = t(DAY_KEYS[d]);
+          row.appendChild(lab);
+          var chips = document.createElement("div"); chips.className = "coach-day-chips";
+          MUSCLES.forEach(function(m){
+            var b = document.createElement("button"); b.type = "button";
+            var on = (adminState.schedule[d] || []).indexOf(m.id) >= 0;
+            b.className = "coach-muscle-chip" + (on ? " on" : "");
+            b.dataset.day = d; b.dataset.muscle = m.id;
+            b.textContent = m.emoji + " " + muscleName(m);
+            b.setAttribute("aria-pressed", on);
+            b.addEventListener("click", function(){
+              var ids = adminState.schedule[d] || (adminState.schedule[d] = []);
+              var i = ids.indexOf(m.id);
+              if(i >= 0) ids.splice(i, 1); else ids.push(m.id);
+              paintSchedule();
+            });
+            chips.appendChild(b);
+          });
+          row.appendChild(chips);
+          schedHost.appendChild(row);
+        });
+      }
+      function loadClient(c){
+        adminState = {editingId: c.id, code: c.code,
+          schedule: JSON.parse(JSON.stringify(c.schedule || {}))};
+        DAYS.forEach(function(d){ if(!adminState.schedule[d]) adminState.schedule[d] = []; });
+        nameInput.value = c.name || "";
+        codeInput.value = c.code;
+        regen.disabled = true;
+        goalSel.value = c.goal || ""; levelSel.value = c.level || "";
+        daysSel.value = c.days || ""; noteInput.value = c.note || "";
+        expInput.value = c.exp || "";
+        paintSchedule();
+        form.scrollIntoView({behavior: reduced ? "auto" : "smooth", block: "start"});
+      }
+      newBtn.addEventListener("click", function(){
+        adminState = blankAdmin();
+        nameInput.value = ""; codeInput.value = adminState.code;
+        regen.disabled = false;
+        goalSel.value = ""; levelSel.value = ""; daysSel.value = "";
+        noteInput.value = ""; expInput.value = "";
+        linkOut.value = ""; paintSchedule();
+      });
+      paintList(); paintSchedule();
+
+      var gen = document.createElement("button"); gen.type = "button";
+      gen.className = "btn btn-terra tool-btn sheet-save"; gen.id = "coachGenBtn";
+      gen.textContent = t("coachGenerate");
+      body.appendChild(gen);
+      var linkOut = document.createElement("textarea");
+      linkOut.className = "sheet-input coach-link"; linkOut.readOnly = true;
+      linkOut.rows = 3; linkOut.id = "coachLinkOut";
+      linkOut.placeholder = t("coachLink");
+      body.appendChild(linkOut);
+      var actions = document.createElement("div"); actions.className = "coach-actions";
+      function copyText(text){
+        function done(){ appToast(t("coachCopied")); }
+        if(navigator.clipboard && navigator.clipboard.writeText)
+          navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+        else fallback();
+        function fallback(){
+          var ta = document.createElement("textarea");
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          try{ document.execCommand("copy"); done(); }catch(e){}
+          ta.remove();
+        }
+      }
+      function inviteMessage(link){
+        return "Hi " + nameInput.value.trim() + "! 💪 Dahlia sent your personal " +
+          "training schedule. Tap this link to open your app — your workouts " +
+          "are already set up for you:\n" + link +
+          "\nYour client code: " + adminState.code +
+          "\nSee you in training! — Dahlia";
+      }
+      var copyLink = document.createElement("button"); copyLink.type = "button";
+      copyLink.className = "btn btn-line tool-btn"; copyLink.textContent = t("coachCopyLink");
+      copyLink.addEventListener("click", function(){
+        if(linkOut.value) copyText(linkOut.value);
+      });
+      var share = document.createElement("button"); share.type = "button";
+      share.className = "btn btn-line tool-btn"; share.textContent = t("coachShare");
+      share.addEventListener("click", function(){
+        if(!linkOut.value) return;
+        if(navigator.share)
+          navigator.share({title: "THE / COACH", text: inviteMessage(linkOut.value),
+            url: linkOut.value}).catch(function(){});
+        else copyText(inviteMessage(linkOut.value));
+      });
+      var copyMsg = document.createElement("button"); copyMsg.type = "button";
+      copyMsg.className = "btn btn-line tool-btn"; copyMsg.textContent = t("coachCopyMsg");
+      copyMsg.addEventListener("click", function(){
+        if(linkOut.value) copyText(inviteMessage(linkOut.value));
+      });
+      actions.appendChild(copyLink); actions.appendChild(share); actions.appendChild(copyMsg);
+      body.appendChild(actions);
+      var localNote = document.createElement("p"); localNote.className = "tool-note";
+      localNote.textContent = t("coachLocalNote"); body.appendChild(localNote);
+
+      gen.addEventListener("click", function(){
+        var name = nameInput.value.trim();
+        if(!name){ appToast(t("coachNameRequired")); nameInput.focus(); return; }
+        var now = Date.now();
+        var client = {
+          id: adminState.editingId || ("client-" + now),
+          name: name, code: adminState.code,
+          goal: goalSel.value || "", level: levelSel.value || "",
+          days: daysSel.value || "", note: noteInput.value.trim(),
+          exp: expInput.value || "",
+          schedule: JSON.parse(JSON.stringify(adminState.schedule)),
+          createdAt: now, updatedAt: now
+        };
+        var clients = coachClients();
+        var idx = clients.findIndex(function(c){ return c.id === client.id; });
+        if(idx >= 0){ client.createdAt = clients[idx].createdAt; clients[idx] = client; }
+        else clients.push(client);
+        lsSet("coach_clients", clients);
+        adminState.editingId = client.id;
+        regen.disabled = true;
+        var payload = {
+          v: 1, n: client.name, c: client.code, s: client.schedule,
+          g: client.goal, l: client.level, d: client.days,
+          note: client.note, exp: client.exp, u: now
+        };
+        var base = location.origin + location.pathname;
+        linkOut.value = base + "#invite=" + encodeInvite(payload);
+        paintList();
+        appToast(t("coachSavedClient"));
+        if(navigator.vibrate) navigator.vibrate(30);
+      });
+    });
+  }
+  function initLock(){
+    if(tryInviteFromHash()) return;
+    if(isUnlocked()) hideLock();
+    else {
+      var s = subscriberData();
+      showLock(s && s.unlocked && inviteExpired(s.exp) ? t("lockExpired") : "");
+    }
+    if(/[?&]coach\b/.test(location.search) && !coachSession)
+      setTimeout(openCoachPin, 350);
+  }
 
   function renderApp(){
     renderTemplates(); renderExSelect(); renderSession();
@@ -3281,6 +4816,7 @@ var I18N = {
     renderProgress(); renderProfile(); renderToday(); renderTodayExtras();
   }
   if(!routeFromHash()) showView("today", false);
+  initLock();
 
 
   /* ---------- language switcher ---------- */
