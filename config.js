@@ -14,7 +14,7 @@ window.COACH_CONFIG = {
   whatsappNumber: "",
 
   // Snapchat username (without @) used by MOTI and Profile.
-  snapchatUsername: "pricilladegrant",
+  snapchatUsername: "000000",
 
   // Optional email for lead questions (reserved for a future
   // email route; MOTI currently sends via WhatsApp, or Snapchat
