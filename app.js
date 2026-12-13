@@ -242,7 +242,136 @@ var I18N = {
   "todayEyebrow": "Your day",
   "todayH": "Today,<br/><span class='serif-i'>let’s move.</span>",
   "todaySuggested": "Today’s suggested workout 🏋️",
-  "todayStart": "Start workout →"
+  "todayStart": "Start workout →",
+  "musclesTitle": "Train a muscle 💪",
+  "musclesSub": "Tap a muscle, pick an exercise, log it.",
+  "muscleChest": "Chest",
+  "muscleBack": "Back",
+  "muscleShoulders": "Shoulders",
+  "muscleBiceps": "Biceps",
+  "muscleTriceps": "Triceps",
+  "muscleLegs": "Legs",
+  "muscleGlutes": "Glutes",
+  "muscleCore": "Abs / Core",
+  "muscleCalves": "Calves",
+  "muscleForearms": "Forearms",
+  "muscleAdd": "+ Add muscle",
+  "muscleAddSub": "Your own muscle group",
+  "muscleAddTitle": "Add your muscle ✨",
+  "muscleNamePh": "e.g. Neck, Traps, Adductors…",
+  "muscleEmojiLabel": "Pick an icon",
+  "muscleSave": "Add muscle",
+  "muscleDelete": "Delete muscle",
+  "muscleDeleteConfirm": "Delete this muscle and its custom exercises?",
+  "muscleExercisesN": "{n} exercises",
+  "muscleNever": "Not trained yet",
+  "muscleLastToday": "Trained today ✅",
+  "muscleLastYesterday": "Yesterday",
+  "muscleLastDays": "{n} days ago",
+  "muscleTodayBadge": "Today 🗓️",
+  "musclePickEx": "Tap an exercise to log it 👇",
+  "exAddCustom": "+ Add exercise",
+  "exAddTitle": "Add exercise to {muscle}",
+  "exNamePh": "Exercise name…",
+  "exDeleteConfirm": "Delete this custom exercise?",
+  "exInSession": "In today's session ✓",
+  "exBest": "Best: {w} {unit}",
+  "logTitle": "Log it 💪",
+  "logLast": "Last time: {sets}",
+  "logBest": "Personal best: {w} {unit} 🏆",
+  "logFirst": "First time — make it count 🌱",
+  "logSave": "Save to today's session ✓",
+  "logSaved": "Saved to today's session 💪",
+  "logSet": "Set",
+  "sheetClose": "Close",
+  "cancelBtn": "Cancel",
+  "schedTitle": "My schedule 🗓️",
+  "schedSub": "Tap a day and choose its muscles.",
+  "schedSplits": "Or apply a ready split",
+  "schedRest": "Rest day 😴",
+  "schedPickDay": "{day}: which muscles?",
+  "schedPickHint": "Tap to add or remove. Saved automatically.",
+  "schedDone": "Done ✓",
+  "schedClearDay": "Make it a rest day",
+  "schedApplied": "Schedule applied 🗓️🎉",
+  "schedApplyConfirm": "Replace your current schedule with this split?",
+  "splitPPL": "Push / Pull / Legs",
+  "splitPPLSub": "6 days · chest, back, legs twice",
+  "splitUpperLower": "Upper / Lower",
+  "splitUpperLowerSub": "4 days · balanced & simple",
+  "splitFullBody": "Full body",
+  "splitFullBodySub": "3 days · great to start 🌱",
+  "dayMon": "Monday",
+  "dayTue": "Tuesday",
+  "dayWed": "Wednesday",
+  "dayThu": "Thursday",
+  "dayFri": "Friday",
+  "daySat": "Saturday",
+  "daySun": "Sunday",
+  "schedTodayTitle": "Today in your schedule 🗓️",
+  "schedStartToday": "Start today's muscles →",
+  "schedSetUp": "Set my schedule →",
+  "schedNoneYet": "No schedule yet. Tell the app which muscles go on which day, and Today will guide you.",
+  "schedRestToday": "Rest day today 😴 Recovery is training too. Water, a walk, sleep well.",
+  "schedTodayIs": "Today is {muscles} day 💪",
+  "exInclineDb": "Incline dumbbell press",
+  "exChestFly": "Chest fly",
+  "exCableCross": "Cable crossover",
+  "exDipsChest": "Chest dips",
+  "exMachinePress": "Machine chest press",
+  "exFloorPress": "Floor press",
+  "exPullup": "Pull-ups",
+  "exCableRow": "Seated cable row",
+  "exTbar": "T-bar row",
+  "exChestRow": "Chest-supported row",
+  "exShrug": "Shrugs",
+  "exBackExt": "Back extension",
+  "exLateralRaise": "Lateral raise",
+  "exFrontRaise": "Front raise",
+  "exRearDelt": "Rear delt fly",
+  "exArnold": "Arnold press",
+  "exUprightRow": "Upright row",
+  "exMachineShoulder": "Machine shoulder press",
+  "exFacePull": "Face pull",
+  "exHammerCurl": "Hammer curl",
+  "exInclineCurl": "Incline curl",
+  "exPreacher": "Preacher curl",
+  "exCableCurl": "Cable curl",
+  "exConcentration": "Concentration curl",
+  "exBarbellCurl": "Barbell curl",
+  "exOverheadExt": "Overhead extension",
+  "exSkull": "Skull crushers",
+  "exCloseBench": "Close-grip bench press",
+  "exKickback": "Triceps kickback",
+  "exRopeExt": "Rope extension",
+  "exDiamondPushup": "Diamond push-ups",
+  "exLegExt": "Leg extension",
+  "exLegCurl": "Leg curl",
+  "exHackSquat": "Hack squat",
+  "exBulgarian": "Bulgarian split squat",
+  "exGluteBridge": "Glute bridge",
+  "exCableKickback": "Cable kickback",
+  "exAbduction": "Hip abduction",
+  "exSumoSquat": "Sumo squat",
+  "exStepUp": "Step-ups",
+  "exFrogPump": "Frog pumps",
+  "exCrunch": "Crunches",
+  "exLegRaise": "Leg raises",
+  "exRussian": "Russian twist",
+  "exCableCrunch": "Cable crunch",
+  "exDeadBug": "Dead bug",
+  "exMountain": "Mountain climbers",
+  "exSidePlank": "Side plank",
+  "exCalfStand": "Standing calf raise",
+  "exCalfSeat": "Seated calf raise",
+  "exCalfLegPress": "Calf press",
+  "exSingleCalf": "Single-leg calf raise",
+  "exJumpRope": "Jump rope",
+  "exWristCurl": "Wrist curl",
+  "exReverseCurl": "Reverse curl",
+  "exFarmer": "Farmer's carry",
+  "exDeadHang": "Dead hang",
+  "exPlatePinch": "Plate pinch"
  },
  "es": {
   "docTitle": "THE / COACH App",
@@ -475,7 +604,136 @@ var I18N = {
   "todayEyebrow": "Tu día",
   "todayH": "Hoy,<br/><span class='serif-i'>a movernos.</span>",
   "todaySuggested": "Entrenamiento sugerido de hoy 🏋️",
-  "todayStart": "Empezar entrenamiento →"
+  "todayStart": "Empezar entrenamiento →",
+  "musclesTitle": "Entrena un músculo 💪",
+  "musclesSub": "Toca un músculo, elige un ejercicio y regístralo.",
+  "muscleChest": "Pecho",
+  "muscleBack": "Espalda",
+  "muscleShoulders": "Hombros",
+  "muscleBiceps": "Bíceps",
+  "muscleTriceps": "Tríceps",
+  "muscleLegs": "Piernas",
+  "muscleGlutes": "Glúteos",
+  "muscleCore": "Abdomen / Core",
+  "muscleCalves": "Gemelos",
+  "muscleForearms": "Antebrazos",
+  "muscleAdd": "＋ Añadir músculo",
+  "muscleAddSub": "Tu propio grupo muscular",
+  "muscleAddTitle": "Añade tu músculo ✨",
+  "muscleNamePh": "p. ej. Cuello, Trapecios…",
+  "muscleEmojiLabel": "Elige un icono",
+  "muscleSave": "Añadir músculo",
+  "muscleDelete": "Eliminar músculo",
+  "muscleDeleteConfirm": "¿Eliminar este músculo y sus ejercicios personalizados?",
+  "muscleExercisesN": "{n} ejercicios",
+  "muscleNever": "Aún sin entrenar",
+  "muscleLastToday": "Entrenado hoy ✅",
+  "muscleLastYesterday": "Ayer",
+  "muscleLastDays": "Hace {n} días",
+  "muscleTodayBadge": "Hoy 🗓️",
+  "musclePickEx": "Toca un ejercicio para registrarlo 👇",
+  "exAddCustom": "+ Añadir ejercicio",
+  "exAddTitle": "Añadir ejercicio a {muscle}",
+  "exNamePh": "Nombre del ejercicio…",
+  "exDeleteConfirm": "¿Eliminar este ejercicio personalizado?",
+  "exInSession": "En la sesión de hoy ✓",
+  "exBest": "Mejor: {w} {unit}",
+  "logTitle": "Regístralo 💪",
+  "logLast": "Última vez: {sets}",
+  "logBest": "Récord personal: {w} {unit} 🏆",
+  "logFirst": "Primera vez: a por ello 🌱",
+  "logSave": "Guardar en la sesión de hoy ✓",
+  "logSaved": "Guardado en la sesión de hoy 💪",
+  "logSet": "Serie",
+  "sheetClose": "Cerrar",
+  "cancelBtn": "Cancelar",
+  "schedTitle": "Mi horario 🗓️",
+  "schedSub": "Toca un día y elige sus músculos.",
+  "schedSplits": "O aplica una rutina lista",
+  "schedRest": "Día de descanso 😴",
+  "schedPickDay": "{day}: ¿qué músculos?",
+  "schedPickHint": "Toca para añadir o quitar. Se guarda solo.",
+  "schedDone": "Listo ✓",
+  "schedClearDay": "Convertir en descanso",
+  "schedApplied": "Horario aplicado 🗓️🎉",
+  "schedApplyConfirm": "¿Reemplazar tu horario actual con esta rutina?",
+  "splitPPL": "Empuje / Tirón / Pierna",
+  "splitPPLSub": "6 días · pecho, espalda y pierna ×2",
+  "splitUpperLower": "Superior / Inferior",
+  "splitUpperLowerSub": "4 días · equilibrado y simple",
+  "splitFullBody": "Cuerpo completo",
+  "splitFullBodySub": "3 días · ideal para empezar 🌱",
+  "dayMon": "Lunes",
+  "dayTue": "Martes",
+  "dayWed": "Miércoles",
+  "dayThu": "Jueves",
+  "dayFri": "Viernes",
+  "daySat": "Sábado",
+  "daySun": "Domingo",
+  "schedTodayTitle": "Hoy en tu horario 🗓️",
+  "schedStartToday": "Empezar los músculos de hoy →",
+  "schedSetUp": "Crear mi horario →",
+  "schedNoneYet": "Aún no hay horario. Dile a la app qué músculos van cada día y Hoy te guiará.",
+  "schedRestToday": "Hoy toca descanso 😴 Recuperarse también es entrenar. Agua, un paseo y a dormir bien.",
+  "schedTodayIs": "Hoy toca {muscles} 💪",
+  "exInclineDb": "Press inclinado con mancuernas",
+  "exChestFly": "Aperturas",
+  "exCableCross": "Cruce de poleas",
+  "exDipsChest": "Fondos para pecho",
+  "exMachinePress": "Press de pecho en máquina",
+  "exFloorPress": "Press en el suelo",
+  "exPullup": "Dominadas",
+  "exCableRow": "Remo en polea sentado",
+  "exTbar": "Remo en T",
+  "exChestRow": "Remo con apoyo en pecho",
+  "exShrug": "Encogimientos",
+  "exBackExt": "Extensión lumbar",
+  "exLateralRaise": "Elevaciones laterales",
+  "exFrontRaise": "Elevaciones frontales",
+  "exRearDelt": "Pájaros",
+  "exArnold": "Press Arnold",
+  "exUprightRow": "Remo al mentón",
+  "exMachineShoulder": "Press de hombros en máquina",
+  "exFacePull": "Face pull",
+  "exHammerCurl": "Curl martillo",
+  "exInclineCurl": "Curl inclinado",
+  "exPreacher": "Curl predicador",
+  "exCableCurl": "Curl en polea",
+  "exConcentration": "Curl concentrado",
+  "exBarbellCurl": "Curl con barra",
+  "exOverheadExt": "Extensión sobre la cabeza",
+  "exSkull": "Press francés",
+  "exCloseBench": "Press agarre cerrado",
+  "exKickback": "Patada de tríceps",
+  "exRopeExt": "Extensión con cuerda",
+  "exDiamondPushup": "Flexiones diamante",
+  "exLegExt": "Extensión de piernas",
+  "exLegCurl": "Curl femoral",
+  "exHackSquat": "Sentadilla hack",
+  "exBulgarian": "Sentadilla búlgara",
+  "exGluteBridge": "Puente de glúteos",
+  "exCableKickback": "Patada en polea",
+  "exAbduction": "Abducción de cadera",
+  "exSumoSquat": "Sentadilla sumo",
+  "exStepUp": "Subidas al banco",
+  "exFrogPump": "Frog pumps",
+  "exCrunch": "Encogimientos abdominales",
+  "exLegRaise": "Elevaciones de piernas",
+  "exRussian": "Giro ruso",
+  "exCableCrunch": "Crunch en polea",
+  "exDeadBug": "Dead bug",
+  "exMountain": "Escaladores",
+  "exSidePlank": "Plancha lateral",
+  "exCalfStand": "Gemelos de pie",
+  "exCalfSeat": "Gemelos sentado",
+  "exCalfLegPress": "Gemelos en prensa",
+  "exSingleCalf": "Gemelos a una pierna",
+  "exJumpRope": "Saltar la cuerda",
+  "exWristCurl": "Curl de muñeca",
+  "exReverseCurl": "Curl inverso",
+  "exFarmer": "Paseo del granjero",
+  "exDeadHang": "Colgarse de la barra",
+  "exPlatePinch": "Pinza con disco"
  },
  "fr": {
   "docTitle": "THE / COACH App",
@@ -708,7 +966,136 @@ var I18N = {
   "todayEyebrow": "Votre journée",
   "todayH": "Aujourd’hui,<br/><span class='serif-i'>on bouge.</span>",
   "todaySuggested": "Séance suggérée du jour 🏋️",
-  "todayStart": "Commencer la séance →"
+  "todayStart": "Commencer la séance →",
+  "musclesTitle": "Travaille un muscle 💪",
+  "musclesSub": "Touche un muscle, choisis un exercice, note-le.",
+  "muscleChest": "Pectoraux",
+  "muscleBack": "Dos",
+  "muscleShoulders": "Épaules",
+  "muscleBiceps": "Biceps",
+  "muscleTriceps": "Triceps",
+  "muscleLegs": "Jambes",
+  "muscleGlutes": "Fessiers",
+  "muscleCore": "Abdos / Gainage",
+  "muscleCalves": "Mollets",
+  "muscleForearms": "Avant-bras",
+  "muscleAdd": "＋ Ajouter un muscle",
+  "muscleAddSub": "Ton propre groupe musculaire",
+  "muscleAddTitle": "Ajoute ton muscle ✨",
+  "muscleNamePh": "ex. Cou, Trapèzes…",
+  "muscleEmojiLabel": "Choisis une icône",
+  "muscleSave": "Ajouter le muscle",
+  "muscleDelete": "Supprimer le muscle",
+  "muscleDeleteConfirm": "Supprimer ce muscle et ses exercices personnalisés ?",
+  "muscleExercisesN": "{n} exercices",
+  "muscleNever": "Pas encore travaillé",
+  "muscleLastToday": "Travaillé aujourd’hui ✅",
+  "muscleLastYesterday": "Hier",
+  "muscleLastDays": "Il y a {n} jours",
+  "muscleTodayBadge": "Aujourd’hui 🗓️",
+  "musclePickEx": "Touche un exercice pour le noter 👇",
+  "exAddCustom": "＋ Ajouter un exercice",
+  "exAddTitle": "Ajouter un exercice à {muscle}",
+  "exNamePh": "Nom de l’exercice…",
+  "exDeleteConfirm": "Supprimer cet exercice personnalisé ?",
+  "exInSession": "Dans la séance du jour ✓",
+  "exBest": "Record : {w} {unit}",
+  "logTitle": "Note-le 💪",
+  "logLast": "Dernière fois : {sets}",
+  "logBest": "Record personnel : {w} {unit} 🏆",
+  "logFirst": "Première fois — à toi de jouer 🌱",
+  "logSave": "Enregistrer dans la séance ✓",
+  "logSaved": "Enregistré dans la séance 💪",
+  "logSet": "Série",
+  "sheetClose": "Fermer",
+  "cancelBtn": "Annuler",
+  "schedTitle": "Mon planning 🗓️",
+  "schedSub": "Touche un jour et choisis ses muscles.",
+  "schedSplits": "Ou applique un programme prêt",
+  "schedRest": "Jour de repos 😴",
+  "schedPickDay": "{day} : quels muscles ?",
+  "schedPickHint": "Touche pour ajouter ou retirer. Enregistré automatiquement.",
+  "schedDone": "Terminé ✓",
+  "schedClearDay": "En faire un jour de repos",
+  "schedApplied": "Planning appliqué 🗓️🎉",
+  "schedApplyConfirm": "Remplacer ton planning actuel par ce programme ?",
+  "splitPPL": "Poussée / Tirage / Jambes",
+  "splitPPLSub": "6 jours · pectoraux, dos, jambes ×2",
+  "splitUpperLower": "Haut / Bas du corps",
+  "splitUpperLowerSub": "4 jours · équilibré et simple",
+  "splitFullBody": "Corps entier",
+  "splitFullBodySub": "3 jours · parfait pour débuter 🌱",
+  "dayMon": "Lundi",
+  "dayTue": "Mardi",
+  "dayWed": "Mercredi",
+  "dayThu": "Jeudi",
+  "dayFri": "Vendredi",
+  "daySat": "Samedi",
+  "daySun": "Dimanche",
+  "schedTodayTitle": "Aujourd’hui dans ton planning 🗓️",
+  "schedStartToday": "Commencer les muscles du jour →",
+  "schedSetUp": "Créer mon planning →",
+  "schedNoneYet": "Pas encore de planning. Dis à l’app quels muscles chaque jour, et Aujourd’hui te guidera.",
+  "schedRestToday": "Repos aujourd’hui 😴 La récupération fait partie de l’entraînement. Eau, marche et bon sommeil.",
+  "schedTodayIs": "Aujourd’hui, c’est {muscles} 💪",
+  "exInclineDb": "Développé incliné haltères",
+  "exChestFly": "Écarté couché",
+  "exCableCross": "Écarté à la poulie",
+  "exDipsChest": "Dips pectoraux",
+  "exMachinePress": "Développé machine",
+  "exFloorPress": "Développé au sol",
+  "exPullup": "Tractions",
+  "exCableRow": "Tirage horizontal poulie",
+  "exTbar": "Rowing barre en T",
+  "exChestRow": "Rowing poitrine appuyée",
+  "exShrug": "Haussements d’épaules",
+  "exBackExt": "Extension du dos",
+  "exLateralRaise": "Élévations latérales",
+  "exFrontRaise": "Élévations frontales",
+  "exRearDelt": "Oiseau",
+  "exArnold": "Développé Arnold",
+  "exUprightRow": "Tirage menton",
+  "exMachineShoulder": "Développé épaules machine",
+  "exFacePull": "Face pull",
+  "exHammerCurl": "Curl marteau",
+  "exInclineCurl": "Curl incliné",
+  "exPreacher": "Curl au pupitre",
+  "exCableCurl": "Curl à la poulie",
+  "exConcentration": "Curl concentré",
+  "exBarbellCurl": "Curl à la barre",
+  "exOverheadExt": "Extension au-dessus de la tête",
+  "exSkull": "Barre au front",
+  "exCloseBench": "Développé prise serrée",
+  "exKickback": "Kickback triceps",
+  "exRopeExt": "Extension à la corde",
+  "exDiamondPushup": "Pompes diamant",
+  "exLegExt": "Extension des jambes",
+  "exLegCurl": "Leg curl",
+  "exHackSquat": "Hack squat",
+  "exBulgarian": "Squat bulgare",
+  "exGluteBridge": "Pont fessier",
+  "exCableKickback": "Kickback à la poulie",
+  "exAbduction": "Abduction de hanche",
+  "exSumoSquat": "Squat sumo",
+  "exStepUp": "Montées sur banc",
+  "exFrogPump": "Frog pumps",
+  "exCrunch": "Crunchs",
+  "exLegRaise": "Relevés de jambes",
+  "exRussian": "Russian twist",
+  "exCableCrunch": "Crunch à la poulie",
+  "exDeadBug": "Dead bug",
+  "exMountain": "Mountain climbers",
+  "exSidePlank": "Gainage latéral",
+  "exCalfStand": "Mollets debout",
+  "exCalfSeat": "Mollets assis",
+  "exCalfLegPress": "Mollets à la presse",
+  "exSingleCalf": "Mollets une jambe",
+  "exJumpRope": "Corde à sauter",
+  "exWristCurl": "Curl poignets",
+  "exReverseCurl": "Curl inversé",
+  "exFarmer": "Marche du fermier",
+  "exDeadHang": "Suspension à la barre",
+  "exPlatePinch": "Pincement de disque"
  },
  "pt": {
   "docTitle": "THE / COACH App",
@@ -941,7 +1328,136 @@ var I18N = {
   "todayEyebrow": "Seu dia",
   "todayH": "Hoje,<br/><span class='serif-i'>vamos treinar.</span>",
   "todaySuggested": "Treino sugerido de hoje 🏋️",
-  "todayStart": "Começar treino →"
+  "todayStart": "Começar treino →",
+  "musclesTitle": "Treine um músculo 💪",
+  "musclesSub": "Toque num músculo, escolha um exercício e registe.",
+  "muscleChest": "Peito",
+  "muscleBack": "Costas",
+  "muscleShoulders": "Ombros",
+  "muscleBiceps": "Bíceps",
+  "muscleTriceps": "Tríceps",
+  "muscleLegs": "Pernas",
+  "muscleGlutes": "Glúteos",
+  "muscleCore": "Abdómen / Core",
+  "muscleCalves": "Gémeos",
+  "muscleForearms": "Antebraços",
+  "muscleAdd": "＋ Adicionar músculo",
+  "muscleAddSub": "O teu próprio grupo muscular",
+  "muscleAddTitle": "Adiciona o teu músculo ✨",
+  "muscleNamePh": "ex. Pescoço, Trapézios…",
+  "muscleEmojiLabel": "Escolhe um ícone",
+  "muscleSave": "Adicionar músculo",
+  "muscleDelete": "Eliminar músculo",
+  "muscleDeleteConfirm": "Eliminar este músculo e os seus exercícios personalizados?",
+  "muscleExercisesN": "{n} exercícios",
+  "muscleNever": "Ainda não treinado",
+  "muscleLastToday": "Treinado hoje ✅",
+  "muscleLastYesterday": "Ontem",
+  "muscleLastDays": "Há {n} dias",
+  "muscleTodayBadge": "Hoje 🗓️",
+  "musclePickEx": "Toque num exercício para registar 👇",
+  "exAddCustom": "＋ Adicionar exercício",
+  "exAddTitle": "Adicionar exercício a {muscle}",
+  "exNamePh": "Nome do exercício…",
+  "exDeleteConfirm": "Eliminar este exercício personalizado?",
+  "exInSession": "Na sessão de hoje ✓",
+  "exBest": "Melhor: {w} {unit}",
+  "logTitle": "Regista 💪",
+  "logLast": "Última vez: {sets}",
+  "logBest": "Recorde pessoal: {w} {unit} 🏆",
+  "logFirst": "Primeira vez — força 🌱",
+  "logSave": "Guardar na sessão de hoje ✓",
+  "logSaved": "Guardado na sessão de hoje 💪",
+  "logSet": "Série",
+  "sheetClose": "Fechar",
+  "cancelBtn": "Cancelar",
+  "schedTitle": "O meu horário 🗓️",
+  "schedSub": "Toque num dia e escolha os músculos.",
+  "schedSplits": "Ou aplica um split pronto",
+  "schedRest": "Dia de descanso 😴",
+  "schedPickDay": "{day}: que músculos?",
+  "schedPickHint": "Toque para adicionar ou remover. Guardado automaticamente.",
+  "schedDone": "Pronto ✓",
+  "schedClearDay": "Tornar dia de descanso",
+  "schedApplied": "Horário aplicado 🗓️🎉",
+  "schedApplyConfirm": "Substituir o teu horário atual por este split?",
+  "splitPPL": "Push / Pull / Legs",
+  "splitPPLSub": "6 dias · peito, costas e pernas ×2",
+  "splitUpperLower": "Superior / Inferior",
+  "splitUpperLowerSub": "4 dias · equilibrado e simples",
+  "splitFullBody": "Corpo inteiro",
+  "splitFullBodySub": "3 dias · ótimo para começar 🌱",
+  "dayMon": "Segunda",
+  "dayTue": "Terça",
+  "dayWed": "Quarta",
+  "dayThu": "Quinta",
+  "dayFri": "Sexta",
+  "daySat": "Sábado",
+  "daySun": "Domingo",
+  "schedTodayTitle": "Hoje no teu horário 🗓️",
+  "schedStartToday": "Começar os músculos de hoje →",
+  "schedSetUp": "Criar o meu horário →",
+  "schedNoneYet": "Ainda sem horário. Diz à app que músculos vão em cada dia e o Hoje guia-te.",
+  "schedRestToday": "Descanso hoje 😴 Recuperar também é treinar. Água, uma caminhada e dorme bem.",
+  "schedTodayIs": "Hoje é dia de {muscles} 💪",
+  "exInclineDb": "Supino inclinado com halteres",
+  "exChestFly": "Crucifixo",
+  "exCableCross": "Crossover no cabo",
+  "exDipsChest": "Paralelas para peito",
+  "exMachinePress": "Supino na máquina",
+  "exFloorPress": "Supino no chão",
+  "exPullup": "Elevações",
+  "exCableRow": "Remada sentada no cabo",
+  "exTbar": "Remada cavalinho",
+  "exChestRow": "Remada com apoio no peito",
+  "exShrug": "Encolhimento de ombros",
+  "exBackExt": "Extensão lombar",
+  "exLateralRaise": "Elevação lateral",
+  "exFrontRaise": "Elevação frontal",
+  "exRearDelt": "Crucifixo invertido",
+  "exArnold": "Desenvolvimento Arnold",
+  "exUprightRow": "Remada alta",
+  "exMachineShoulder": "Desenvolvimento na máquina",
+  "exFacePull": "Face pull",
+  "exHammerCurl": "Rosca martelo",
+  "exInclineCurl": "Rosca inclinada",
+  "exPreacher": "Rosca Scott",
+  "exCableCurl": "Rosca no cabo",
+  "exConcentration": "Rosca concentrada",
+  "exBarbellCurl": "Rosca direta",
+  "exOverheadExt": "Extensão acima da cabeça",
+  "exSkull": "Tríceps testa",
+  "exCloseBench": "Supino fechado",
+  "exKickback": "Coice de tríceps",
+  "exRopeExt": "Extensão com corda",
+  "exDiamondPushup": "Flexões diamante",
+  "exLegExt": "Cadeira extensora",
+  "exLegCurl": "Mesa flexora",
+  "exHackSquat": "Agachamento hack",
+  "exBulgarian": "Agachamento búlgaro",
+  "exGluteBridge": "Ponte de glúteos",
+  "exCableKickback": "Coice no cabo",
+  "exAbduction": "Abdução de quadril",
+  "exSumoSquat": "Agachamento sumo",
+  "exStepUp": "Subida no banco",
+  "exFrogPump": "Frog pumps",
+  "exCrunch": "Abdominais",
+  "exLegRaise": "Elevação de pernas",
+  "exRussian": "Russian twist",
+  "exCableCrunch": "Abdominal no cabo",
+  "exDeadBug": "Dead bug",
+  "exMountain": "Mountain climbers",
+  "exSidePlank": "Prancha lateral",
+  "exCalfStand": "Gémeos em pé",
+  "exCalfSeat": "Gémeos sentado",
+  "exCalfLegPress": "Gémeos no leg press",
+  "exSingleCalf": "Gémeos unilateral",
+  "exJumpRope": "Saltar à corda",
+  "exWristCurl": "Rosca de punho",
+  "exReverseCurl": "Rosca inversa",
+  "exFarmer": "Farmer's carry",
+  "exDeadHang": "Dead hang",
+  "exPlatePinch": "Plate pinch"
  }
 };
 
@@ -1911,7 +2427,25 @@ var I18N = {
   function lsGet(k, fb){ try{ var v = JSON.parse(localStorage.getItem(k) || "null"); return v == null ? fb : v; }catch(e){ return fb; } }
   function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 
-  var EXERCISES = ["exSquat","exBench","exDeadlift","exRow","exOhp","exLat","exLegPress","exCurl","exTriceps","exLunge","exPushup","exPlank","exHipThrust","exRdl"];
+  /* ----- muscle-first library (existing exercise keys kept for history/PRs) ----- */
+  var MUSCLES = [
+    {id:"chest",     key:"muscleChest",     emoji:"💥", g:["#c7502b","#eda27c"], ex:["exBench","exPushup","exInclineDb","exChestFly","exCableCross","exDipsChest","exMachinePress","exFloorPress"]},
+    {id:"back",      key:"muscleBack",      emoji:"🦅", g:["#3a2a5e","#7c5cff"], ex:["exDeadlift","exRow","exLat","exPullup","exCableRow","exTbar","exChestRow","exShrug","exBackExt"]},
+    {id:"shoulders", key:"muscleShoulders", emoji:"🏔️", g:["#0d4f47","#1fb6a6"], ex:["exOhp","exLateralRaise","exFrontRaise","exRearDelt","exArnold","exUprightRow","exMachineShoulder","exFacePull"]},
+    {id:"biceps",    key:"muscleBiceps",    emoji:"💪", g:["#b2431f","#e07a4a"], ex:["exCurl","exHammerCurl","exInclineCurl","exPreacher","exCableCurl","exConcentration","exBarbellCurl"]},
+    {id:"triceps",   key:"muscleTriceps",   emoji:"🦾", g:["#5e2a4a","#c75c8a"], ex:["exTriceps","exOverheadExt","exSkull","exCloseBench","exKickback","exRopeExt","exDiamondPushup"]},
+    {id:"legs",      key:"muscleLegs",      emoji:"🦵", g:["#1d3a5f","#4a90d9"], ex:["exSquat","exLegPress","exLunge","exRdl","exLegExt","exLegCurl","exHackSquat","exBulgarian"]},
+    {id:"glutes",    key:"muscleGlutes",    emoji:"🍑", g:["#7a3b22","#eda27c"], ex:["exHipThrust","exGluteBridge","exCableKickback","exAbduction","exSumoSquat","exStepUp","exFrogPump"]},
+    {id:"core",      key:"muscleCore",      emoji:"🎯", g:["#4a3a10","#d9a441"], ex:["exPlank","exCrunch","exLegRaise","exRussian","exCableCrunch","exDeadBug","exMountain","exSidePlank"]},
+    {id:"calves",    key:"muscleCalves",    emoji:"🦶", g:["#23402a","#5cb85c"], ex:["exCalfStand","exCalfSeat","exCalfLegPress","exSingleCalf","exJumpRope"]},
+    {id:"forearms",  key:"muscleForearms",  emoji:"✊", g:["#3d3d3d","#8a8a8a"], ex:["exWristCurl","exReverseCurl","exFarmer","exDeadHang","exPlatePinch"]}
+  ];
+  var EXERCISES = [];
+  MUSCLES.forEach(function(m){ m.ex.forEach(function(k){ if(EXERCISES.indexOf(k) < 0) EXERCISES.push(k); }); });
+  function muscleOfKey(key){
+    for(var i = 0; i < MUSCLES.length; i++) if(MUSCLES[i].ex.indexOf(key) >= 0) return MUSCLES[i].id;
+    return null;
+  }
   var TEMPLATES = {
     beginner:[["exSquat",3,10],["exPushup",3,8],["exRow",3,10],["exLunge",2,10],["exPlank",2,1]],
     intermediate:[["exSquat",4,6],["exBench",4,6],["exRow",4,8],["exOhp",3,8],["exCurl",3,12]],
@@ -1933,7 +2467,7 @@ var I18N = {
   }
   function startTemplate(name){
     session = {exercises: TEMPLATES[name].map(function(x){
-      return {key:x[0], name:null, sets:Array.from({length:x[1]}, function(){ return {reps:x[2], weightKg:0}; })};
+      return {key:x[0], name:null, muscle:muscleOfKey(x[0]), sets:Array.from({length:x[1]}, function(){ return {reps:x[2], weightKg:0}; })};
     })};
     saveDraft(); renderSession();
     if(navigator.vibrate) navigator.vibrate(20);
@@ -1980,7 +2514,9 @@ var I18N = {
     session.exercises.forEach(function(ex, ei){
       var card = document.createElement("div"); card.className = "ex-card";
       var head = document.createElement("div"); head.className = "ex-head";
-      head.innerHTML = "<b>" + esc(exName(ex)) + "</b>";
+      var _m = ex.muscle ? muscleById(ex.muscle) : null;
+      head.innerHTML = "<b>" + esc(exName(ex)) + "</b>" +
+        (_m ? '<span class="ex-muscle-tag">' + esc(_m.emoji) + " " + esc(muscleName(_m)) + "</span>" : "");
       var rm = document.createElement("button"); rm.type = "button"; rm.className = "mini-btn";
       rm.textContent = t("woRemove");
       rm.addEventListener("click", function(){ session.exercises.splice(ei,1); saveDraft(); renderSession(); });
@@ -2028,8 +2564,8 @@ var I18N = {
     var custom = document.getElementById("exCustom").value.trim();
     var key = document.getElementById("exSelect").value;
     session.exercises.push(custom
-      ? {key:null, name:custom, sets:[{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]}
-      : {key:key, name:null, sets:[{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]});
+      ? {key:null, name:custom, muscle:null, sets:[{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]}
+      : {key:key, name:null, muscle:muscleOfKey(key), sets:[{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]});
     document.getElementById("exCustom").value = "";
     saveDraft(); renderSession();
   });
@@ -2038,26 +2574,19 @@ var I18N = {
       unit = pair[1]; lsSet("coach_unit", unit); renderSession(); renderProgress();
     });
   });
-  var restTimer = null;
   document.querySelectorAll("[data-rest]").forEach(function(b){
     b.addEventListener("click", function(){
-      var left = parseInt(b.dataset.rest,10), clock = document.getElementById("restClock");
-      clearInterval(restTimer);
-      clock.textContent = tmFmt(left);
-      restTimer = setInterval(function(){
-        left--; clock.textContent = tmFmt(Math.max(0,left));
-        if(left <= 0){ clearInterval(restTimer); clock.textContent = "✅"; tmBeep(880, 500); }
-      }, 1000);
+      startRest(document.getElementById("restClock"), parseInt(b.dataset.rest,10));
     });
   });
   document.getElementById("discardBtn").addEventListener("click", function(){
     if(!session.exercises.length || confirm(t("woDiscardConfirm"))){
-      session = {exercises:[]}; saveDraft(); renderSession();
+      session = {exercises:[]}; saveDraft(); renderSession(); renderMuscles();
     }
   });
   document.getElementById("finishBtn").addEventListener("click", function(){
     var clean = session.exercises.map(function(ex){
-      return {key:ex.key, name:ex.name, sets:ex.sets.filter(function(s){ return s.reps > 0; })};
+      return {key:ex.key, name:ex.name, muscle:ex.muscle || null, sets:ex.sets.filter(function(s){ return s.reps > 0; })};
     }).filter(function(ex){ return ex.sets.length; });
     if(!clean.length){ appToast(t("woNeedSet")); return; }
     var workouts = lsGet("coach_workouts", []);
@@ -2065,11 +2594,477 @@ var I18N = {
     lsSet("coach_workouts", workouts.slice(-500));
     var list = checkins(), today = dayKey(new Date());
     if(list.indexOf(today) < 0){ list.push(today); lsSet("coach_checkins", list.slice(-400)); }
-    session = {exercises:[]}; saveDraft(); renderSession(); renderToday();
+    session = {exercises:[]}; saveDraft(); renderSession(); renderToday(); renderMuscles();
     appToast(t("woSaved"));
     if(navigator.vibrate) navigator.vibrate([60,40,120]);
     showView("progress");
   });
+
+
+  /* ================= MUSCLES, LOG SHEET & SCHEDULE ================= */
+  var DAYS = ["mon","tue","wed","thu","fri","sat","sun"];
+  var DAY_KEYS = {mon:"dayMon",tue:"dayTue",wed:"dayWed",thu:"dayThu",fri:"dayFri",sat:"daySat",sun:"daySun"};
+  var SPLITS = [
+    {id:"ppl", t:"splitPPL", s:"splitPPLSub", days:{mon:["chest","shoulders","triceps"],tue:["back","biceps"],wed:["legs","glutes","calves"],thu:[],fri:["chest","shoulders","triceps"],sat:["back","biceps"],sun:["legs","glutes","calves"]}},
+    {id:"ul", t:"splitUpperLower", s:"splitUpperLowerSub", days:{mon:["chest","back","shoulders","biceps","triceps"],tue:["legs","glutes","calves","core"],wed:[],thu:["chest","back","shoulders","biceps","triceps"],fri:["legs","glutes","calves","core"],sat:[],sun:[]}},
+    {id:"fb", t:"splitFullBody", s:"splitFullBodySub", days:{mon:["chest","back","legs","core"],tue:[],wed:["shoulders","biceps","triceps","glutes"],thu:[],fri:["chest","back","legs","core"],sat:[],sun:[]}}
+  ];
+  var selectedMuscle = null;
+  function customMuscles(){ return lsGet("coach_custom_muscles", []); }
+  function customExercises(){ return lsGet("coach_custom_exercises", []); }
+  function allMuscles(){
+    return MUSCLES.concat(customMuscles().map(function(c){
+      return {id:c.id, name:c.name, emoji:c.emoji || "⭐", g:["#2b2118","#c7502b"], ex:[], custom:true};
+    }));
+  }
+  function muscleById(id){
+    var all = allMuscles();
+    for(var i = 0; i < all.length; i++) if(all[i].id === id) return all[i];
+    return null;
+  }
+  function muscleName(m){ return m ? (m.key ? t(m.key) : m.name) : ""; }
+  function muscleExercises(m){
+    var list = (m.ex || []).map(function(k){ return {key:k, name:null, muscle:m.id}; });
+    customExercises().filter(function(c){ return c.muscleId === m.id; })
+      .forEach(function(c){ list.push({key:null, name:c.name, muscle:m.id, customId:c.id}); });
+    return list;
+  }
+  function schedule(){ return lsGet("coach_schedule", null); }
+  function todayDayId(){ return DAYS[(new Date().getDay() + 6) % 7]; }
+  function exMuscleId(ex){
+    if(ex.muscle) return ex.muscle;
+    if(ex.key) return muscleOfKey(ex.key);
+    var c = customExercises().filter(function(x){ return x.name === ex.name; })[0];
+    return c ? c.muscleId : null;
+  }
+  function lastTrainedLabel(muscleId){
+    var best = null;
+    lsGet("coach_workouts", []).forEach(function(w){
+      if(w.exercises.some(function(ex){ return exMuscleId(ex) === muscleId; }))
+        if(!best || w.date > best) best = w.date;
+    });
+    if(session.exercises.some(function(ex){ return exMuscleId(ex) === muscleId; }))
+      best = dayKey(new Date());
+    if(!best) return t("muscleNever");
+    var today = new Date(); today.setHours(0,0,0,0);
+    var d = new Date(best + "T00:00:00");
+    var diff = Math.round((today - d) / 86400000);
+    if(diff <= 0) return t("muscleLastToday");
+    if(diff === 1) return t("muscleLastYesterday");
+    return t("muscleLastDays").replace("{n}", diff);
+  }
+  function exHistory(ex){
+    var workouts = lsGet("coach_workouts", []), last = null, best = 0;
+    workouts.forEach(function(w){ w.exercises.forEach(function(e){
+      var match = ex.key ? e.key === ex.key : (!e.key && e.name === ex.name);
+      if(!match) return;
+      last = e;
+      e.sets.forEach(function(s){ if(s.weightKg > best) best = s.weightKg; });
+    }); });
+    return {last:last, best:best};
+  }
+  function setsSummary(sets){
+    return sets.map(function(s){
+      return s.weightKg ? s.reps + "×" + toDisplay(s.weightKg) : String(s.reps);
+    }).join(", ");
+  }
+  function inSession(ex){
+    return session.exercises.some(function(e){
+      return ex.key ? e.key === ex.key : (!e.key && e.name === ex.name);
+    });
+  }
+
+  /* ----- bottom sheet ----- */
+  var sheetOverlay = document.getElementById("sheetOverlay");
+  function openSheet(build){
+    var body = document.getElementById("sheetBody");
+    body.innerHTML = "";
+    build(body);
+    sheetOverlay.classList.remove("hidden");
+    requestAnimationFrame(function(){ sheetOverlay.classList.add("open"); });
+    sheetOverlay.setAttribute("aria-hidden","false");
+    document.body.classList.add("sheet-open");
+    var f = body.querySelector("input,button:not(.sheet-x)");
+    if(f && f.tagName === "INPUT") setTimeout(function(){ f.focus(); }, 350);
+  }
+  function closeSheet(){
+    sheetOverlay.classList.remove("open");
+    sheetOverlay.setAttribute("aria-hidden","true");
+    document.body.classList.remove("sheet-open");
+    setTimeout(function(){ sheetOverlay.classList.add("hidden"); }, 320);
+  }
+  sheetOverlay.addEventListener("click", function(e){ if(e.target === sheetOverlay) closeSheet(); });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && !sheetOverlay.classList.contains("hidden")) closeSheet();
+  });
+  function sheetHead(body, title, sub){
+    var head = document.createElement("div"); head.className = "sheet-head";
+    head.innerHTML = "<div><h3 id=\"sheetTitle\">" + esc(title) + "</h3>" +
+      (sub ? "<p>" + esc(sub) + "</p>" : "") + "</div>";
+    var x = document.createElement("button"); x.type = "button"; x.className = "sheet-x";
+    x.textContent = "×"; x.setAttribute("aria-label", t("sheetClose"));
+    x.addEventListener("click", closeSheet);
+    head.appendChild(x); body.appendChild(head);
+    return head;
+  }
+  function startRest(clock, secs){
+    clearInterval(startRest._t);
+    var left = secs;
+    clock.textContent = tmFmt(left);
+    startRest._t = setInterval(function(){
+      left--; clock.textContent = tmFmt(Math.max(0, left));
+      if(left <= 0){ clearInterval(startRest._t); clock.textContent = "✅"; tmBeep(880, 500); }
+    }, 1000);
+  }
+
+  /* ----- muscle grid + detail ----- */
+  function renderMuscles(){
+    var host = document.getElementById("muscleGrid"); if(!host) return;
+    var sched = schedule(), todays = (sched && sched[todayDayId()]) || [];
+    host.innerHTML = "";
+    allMuscles().forEach(function(m){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "muscle-card" + (selectedMuscle === m.id ? " on" : "");
+      b.style.setProperty("--g1", m.g[0]); b.style.setProperty("--g2", m.g[1]);
+      b.innerHTML =
+        (todays.indexOf(m.id) >= 0 ? '<span class="muscle-today">' + esc(t("muscleTodayBadge")) + "</span>" : "") +
+        '<span class="muscle-emoji" aria-hidden="true">' + esc(m.emoji) + "</span>" +
+        "<b>" + esc(muscleName(m)) + "</b>" +
+        "<small>" + esc(t("muscleExercisesN").replace("{n}", muscleExercises(m).length)) +
+        " · " + esc(lastTrainedLabel(m.id)) + "</small>";
+      b.addEventListener("click", function(){ openMuscle(m.id, true); });
+      host.appendChild(b);
+    });
+    var add = document.createElement("button");
+    add.type = "button"; add.className = "muscle-card muscle-add";
+    add.innerHTML = '<span class="muscle-emoji" aria-hidden="true">➕</span><b>' +
+      esc(t("muscleAdd")) + "</b><small>" + esc(t("muscleAddSub")) + "</small>";
+    add.addEventListener("click", openAddMuscle);
+    host.appendChild(add);
+    if(selectedMuscle && muscleById(selectedMuscle)) renderMuscleDetail(false);
+    else { var d = document.getElementById("muscleDetail"); if(d) d.hidden = true; }
+  }
+  function openMuscle(id, scroll){
+    selectedMuscle = id;
+    renderMuscles();
+    renderMuscleDetail(scroll);
+  }
+  function renderMuscleDetail(scroll){
+    var host = document.getElementById("muscleDetail"); if(!host) return;
+    var m = muscleById(selectedMuscle);
+    if(!m){ host.hidden = true; return; }
+    host.hidden = false;
+    host.innerHTML = "";
+    var head = document.createElement("div"); head.className = "muscle-detail-head";
+    head.style.setProperty("--g1", m.g[0]); head.style.setProperty("--g2", m.g[1]);
+    head.innerHTML = '<span class="muscle-emoji" aria-hidden="true">' + esc(m.emoji) + "</span>" +
+      "<div><h3>" + esc(muscleName(m)) + "</h3><p>" + esc(t("musclePickEx")) +
+      " · " + esc(lastTrainedLabel(m.id)) + "</p></div>";
+    if(m.custom){
+      var del = document.createElement("button"); del.type = "button"; del.className = "mini-btn danger";
+      del.textContent = "🗑️"; del.setAttribute("aria-label", t("muscleDelete"));
+      del.addEventListener("click", function(){
+        if(!confirm(t("muscleDeleteConfirm"))) return;
+        lsSet("coach_custom_muscles", customMuscles().filter(function(c){ return c.id !== m.id; }));
+        lsSet("coach_custom_exercises", customExercises().filter(function(c){ return c.muscleId !== m.id; }));
+        var sched = schedule();
+        if(sched){ DAYS.forEach(function(d){ sched[d] = (sched[d] || []).filter(function(x){ return x !== m.id; }); }); lsSet("coach_schedule", sched); }
+        selectedMuscle = null;
+        renderMuscles(); renderSchedule(); renderTodaySchedule();
+      });
+      head.appendChild(del);
+    }
+    host.appendChild(head);
+    var list = document.createElement("div"); list.className = "ex-list";
+    muscleExercises(m).forEach(function(ex){
+      var hist = exHistory(ex);
+      var row = document.createElement("div"); row.className = "ex-row";
+      var main = document.createElement("button"); main.type = "button"; main.className = "ex-row-main";
+      main.innerHTML = "<b>" + esc(exName(ex)) + "</b><small>" +
+        (inSession(ex) ? esc(t("exInSession"))
+          : hist.best ? esc(t("exBest").replace("{w}", toDisplay(hist.best)).replace("{unit}", unit))
+          : esc(t("logFirst"))) + "</small>";
+      var chev = document.createElement("span"); chev.className = "ex-chev"; chev.textContent = "＋";
+      main.appendChild(chev);
+      main.addEventListener("click", function(){ openLogSheet(ex); });
+      row.appendChild(main);
+      if(ex.customId){
+        var dx = document.createElement("button"); dx.type = "button"; dx.className = "mini-btn danger";
+        dx.textContent = "×"; dx.setAttribute("aria-label", t("woRemove"));
+        dx.addEventListener("click", function(){
+          if(!confirm(t("exDeleteConfirm"))) return;
+          lsSet("coach_custom_exercises", customExercises().filter(function(c){ return c.id !== ex.customId; }));
+          renderMuscles();
+        });
+        row.appendChild(dx);
+      }
+      list.appendChild(row);
+    });
+    host.appendChild(list);
+    var addEx = document.createElement("button"); addEx.type = "button";
+    addEx.className = "btn btn-line tool-btn ex-add-btn";
+    addEx.textContent = t("exAddCustom");
+    addEx.addEventListener("click", function(){ openAddExercise(m); });
+    host.appendChild(addEx);
+    if(scroll) host.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+  }
+  function openAddMuscle(){
+    openSheet(function(body){
+      sheetHead(body, t("muscleAddTitle"), t("muscleAddSub"));
+      var input = document.createElement("input");
+      input.className = "sheet-input"; input.type = "text"; input.maxLength = 40;
+      input.placeholder = t("muscleNamePh");
+      body.appendChild(input);
+      var lbl = document.createElement("p"); lbl.className = "sheet-label";
+      lbl.textContent = t("muscleEmojiLabel"); body.appendChild(lbl);
+      var picked = "⭐", row = document.createElement("div"); row.className = "emoji-row";
+      ["⭐","💪","🔥","🦵","🎯","🏋️","⚡","🦾","🍑","🧠"].forEach(function(e){
+        var b = document.createElement("button"); b.type = "button";
+        b.className = "emoji-pick" + (e === picked ? " on" : ""); b.textContent = e;
+        b.addEventListener("click", function(){
+          picked = e;
+          row.querySelectorAll(".emoji-pick").forEach(function(x){ x.classList.toggle("on", x === b); });
+        });
+        row.appendChild(b);
+      });
+      body.appendChild(row);
+      var save = document.createElement("button"); save.type = "button";
+      save.className = "btn btn-terra tool-btn sheet-save"; save.textContent = t("muscleSave");
+      save.addEventListener("click", function(){
+        var name = input.value.trim(); if(!name){ input.focus(); return; }
+        var id = "custom-" + Date.now();
+        var list = customMuscles(); list.push({id:id, name:name, emoji:picked});
+        lsSet("coach_custom_muscles", list);
+        closeSheet(); openMuscle(id, true);
+      });
+      body.appendChild(save);
+    });
+  }
+  function openAddExercise(m){
+    openSheet(function(body){
+      sheetHead(body, t("exAddTitle").replace("{muscle}", muscleName(m)), null);
+      var input = document.createElement("input");
+      input.className = "sheet-input"; input.type = "text"; input.maxLength = 60;
+      input.placeholder = t("exNamePh");
+      body.appendChild(input);
+      var save = document.createElement("button"); save.type = "button";
+      save.className = "btn btn-terra tool-btn sheet-save"; save.textContent = t("exAddCustom");
+      save.addEventListener("click", function(){
+        var name = input.value.trim(); if(!name){ input.focus(); return; }
+        var list = customExercises();
+        list.push({id:"cex-" + Date.now(), muscleId:m.id, name:name});
+        lsSet("coach_custom_exercises", list);
+        closeSheet(); renderMuscles();
+        openLogSheet({key:null, name:name, muscle:m.id});
+      });
+      body.appendChild(save);
+    });
+  }
+
+  /* ----- exercise log sheet ----- */
+  function openLogSheet(ex){
+    var existing = session.exercises.filter(function(e){
+      return ex.key ? e.key === ex.key : (!e.key && e.name === ex.name);
+    })[0];
+    var hist = exHistory(ex);
+    var sets = (existing ? existing.sets : (hist.last ? hist.last.sets : [{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]))
+      .map(function(s){ return {reps:s.reps, weightKg:s.weightKg || 0}; });
+    openSheet(function(body){
+      var m = muscleById(ex.muscle);
+      sheetHead(body, exName(ex), (m ? m.emoji + " " + muscleName(m) + " · " : "") + t("logTitle"));
+      var meta = document.createElement("div"); meta.className = "log-meta";
+      meta.innerHTML =
+        (hist.last ? "<span>🕘 " + esc(t("logLast").replace("{sets}", setsSummary(hist.last.sets) + (hist.best ? " " + unit : ""))) + "</span>" : "<span>" + esc(t("logFirst")) + "</span>") +
+        (hist.best ? "<span>🏆 " + esc(t("logBest").replace("{w}", toDisplay(hist.best)).replace("{unit}", unit)) + "</span>" : "");
+      body.appendChild(meta);
+      var unitRow = document.createElement("div"); unitRow.className = "unit-toggle log-unit";
+      ["kg","lb"].forEach(function(u){
+        var b = document.createElement("button"); b.type = "button"; b.textContent = u;
+        b.className = unit === u ? "on" : "";
+        b.addEventListener("click", function(){
+          unit = u; lsSet("coach_unit", unit);
+          closeSheet(); renderSession(); renderProgress();
+          setTimeout(function(){ openLogSheet(ex); }, 340);
+        });
+        unitRow.appendChild(b);
+      });
+      body.appendChild(unitRow);
+      var table = document.createElement("div"); table.className = "sets log-sets";
+      body.appendChild(table);
+      function renderSets(){
+        table.innerHTML = '<div class="set-row set-head"><span>' + esc(t("logSet")) +
+          "</span><span>" + esc(t("woReps")) + "</span><span>" + esc(t("woWeight")) +
+          " (" + unit + ")</span><span></span></div>";
+        sets.forEach(function(s, si){
+          var row = document.createElement("div"); row.className = "set-row";
+          row.innerHTML = "<span class=\"set-num\">" + (si + 1) + "</span>";
+          var reps = document.createElement("input");
+          reps.type = "number"; reps.inputMode = "numeric"; reps.min = "0"; reps.max = "999";
+          reps.value = s.reps || ""; reps.setAttribute("aria-label", t("woReps"));
+          reps.addEventListener("input", function(){ s.reps = parseInt(reps.value, 10) || 0; });
+          var wt = document.createElement("input");
+          wt.type = "number"; wt.inputMode = "decimal"; wt.min = "0"; wt.step = "0.5";
+          wt.value = s.weightKg ? toDisplay(s.weightKg) : ""; wt.setAttribute("aria-label", t("woWeight"));
+          wt.addEventListener("input", function(){ s.weightKg = toKg(parseFloat(wt.value) || 0); });
+          var del = document.createElement("button"); del.type = "button"; del.className = "mini-btn";
+          del.textContent = "×"; del.setAttribute("aria-label", t("woRemove"));
+          del.addEventListener("click", function(){ sets.splice(si, 1); renderSets(); });
+          row.appendChild(reps); row.appendChild(wt); row.appendChild(del);
+          table.appendChild(row);
+        });
+      }
+      renderSets();
+      var addSet = document.createElement("button"); addSet.type = "button";
+      addSet.className = "mini-btn add-set"; addSet.textContent = t("woAddSet");
+      addSet.addEventListener("click", function(){
+        var last = sets[sets.length - 1] || {reps:10, weightKg:0};
+        sets.push({reps:last.reps, weightKg:last.weightKg}); renderSets();
+      });
+      body.appendChild(addSet);
+      var rest = document.createElement("div"); rest.className = "rest-row log-rest";
+      rest.innerHTML = "<span>" + esc(t("woRest")) + "</span>";
+      var clock = document.createElement("b"); clock.className = "rest-clock"; clock.setAttribute("aria-live","polite");
+      [60,90,120].forEach(function(sec){
+        var b = document.createElement("button"); b.type = "button"; b.className = "chip-btn";
+        b.textContent = sec + "s";
+        b.addEventListener("click", function(){ startRest(clock, sec); });
+        rest.appendChild(b);
+      });
+      rest.appendChild(clock);
+      body.appendChild(rest);
+      var save = document.createElement("button"); save.type = "button";
+      save.className = "btn btn-terra tool-btn sheet-save"; save.textContent = t("logSave");
+      save.addEventListener("click", function(){
+        var clean = sets.filter(function(s){ return s.reps > 0; });
+        if(!clean.length){ appToast(t("woNeedSet")); return; }
+        var idx = session.exercises.findIndex(function(e){
+          return ex.key ? e.key === ex.key : (!e.key && e.name === ex.name);
+        });
+        var entry = {key:ex.key || null, name:ex.name || null, muscle:ex.muscle || null, sets:clean};
+        if(idx >= 0) session.exercises[idx] = entry; else session.exercises.push(entry);
+        saveDraft(); closeSheet();
+        renderSession(); renderMuscles();
+        appToast(t("logSaved"));
+        if(navigator.vibrate) navigator.vibrate(30);
+      });
+      body.appendChild(save);
+    });
+  }
+
+  /* ----- weekly schedule ----- */
+  function renderSchedule(){
+    var host = document.getElementById("scheduleList"); if(!host) return;
+    var sched = schedule() || {};
+    host.innerHTML = "";
+    DAYS.forEach(function(d){
+      var ids = sched[d] || [];
+      var row = document.createElement("button"); row.type = "button";
+      row.className = "sched-row" + (d === todayDayId() ? " today" : "");
+      var chips = ids.length
+        ? ids.map(function(id){
+            var m = muscleById(id);
+            return m ? '<span class="sched-chip">' + esc(m.emoji) + " " + esc(muscleName(m)) + "</span>" : "";
+          }).join("")
+        : '<span class="sched-rest">' + esc(t("schedRest")) + "</span>";
+      row.innerHTML = "<b>" + esc(t(DAY_KEYS[d])) + "</b><span class=\"sched-chips\">" + chips +
+        '</span><span class="ex-chev">›</span>';
+      row.addEventListener("click", function(){ openDayPicker(d); });
+      host.appendChild(row);
+    });
+    var splits = document.getElementById("splitRow");
+    if(splits){
+      splits.innerHTML = "";
+      SPLITS.forEach(function(sp){
+        var b = document.createElement("button"); b.type = "button"; b.className = "split-card";
+        b.innerHTML = "<b>" + esc(t(sp.t)) + "</b><small>" + esc(t(sp.s)) + "</small>";
+        b.addEventListener("click", function(){
+          var cur = schedule();
+          var hasAny = cur && DAYS.some(function(d){ return (cur[d] || []).length; });
+          if(hasAny && !confirm(t("schedApplyConfirm"))) return;
+          var copy = {};
+          DAYS.forEach(function(d){ copy[d] = (sp.days[d] || []).slice(); });
+          lsSet("coach_schedule", copy);
+          renderSchedule(); renderTodaySchedule(); renderMuscles();
+          appToast(t("schedApplied"));
+          if(navigator.vibrate) navigator.vibrate(30);
+        });
+        splits.appendChild(b);
+      });
+    }
+  }
+  function openDayPicker(day){
+    openSheet(function(body){
+      sheetHead(body, t("schedPickDay").replace("{day}", t(DAY_KEYS[day])), t("schedPickHint"));
+      var grid = document.createElement("div"); grid.className = "pick-grid";
+      function paint(){
+        var sched = schedule() || {}, ids = sched[day] || [];
+        grid.querySelectorAll(".pick-chip").forEach(function(c){
+          var on = ids.indexOf(c.dataset.id) >= 0;
+          c.classList.toggle("on", on); c.setAttribute("aria-pressed", on);
+        });
+      }
+      allMuscles().forEach(function(m){
+        var b = document.createElement("button"); b.type = "button"; b.className = "pick-chip";
+        b.dataset.id = m.id;
+        b.innerHTML = esc(m.emoji) + " " + esc(muscleName(m));
+        b.addEventListener("click", function(){
+          var sched = schedule() || {};
+          DAYS.forEach(function(d){ if(!sched[d]) sched[d] = []; });
+          var i = sched[day].indexOf(m.id);
+          if(i >= 0) sched[day].splice(i, 1); else sched[day].push(m.id);
+          lsSet("coach_schedule", sched);
+          paint(); renderSchedule(); renderTodaySchedule(); renderMuscles();
+          if(navigator.vibrate) navigator.vibrate(12);
+        });
+        grid.appendChild(b);
+      });
+      body.appendChild(grid);
+      paint();
+      var actions = document.createElement("div"); actions.className = "sheet-actions";
+      var clear = document.createElement("button"); clear.type = "button";
+      clear.className = "btn btn-line tool-btn"; clear.textContent = t("schedClearDay");
+      clear.addEventListener("click", function(){
+        var sched = schedule() || {};
+        DAYS.forEach(function(d){ if(!sched[d]) sched[d] = []; });
+        sched[day] = []; lsSet("coach_schedule", sched);
+        paint(); renderSchedule(); renderTodaySchedule(); renderMuscles();
+      });
+      var done = document.createElement("button"); done.type = "button";
+      done.className = "btn btn-terra tool-btn"; done.textContent = t("schedDone");
+      done.addEventListener("click", closeSheet);
+      actions.appendChild(clear); actions.appendChild(done);
+      body.appendChild(actions);
+    });
+  }
+  function renderTodaySchedule(){
+    var chips = document.getElementById("todayScheduleChips"),
+        text = document.getElementById("todayScheduleText"),
+        btn = document.getElementById("todayScheduleBtn");
+    if(!chips || !text || !btn) return;
+    var sched = schedule();
+    if(!sched){
+      chips.innerHTML = "";
+      text.textContent = t("schedNoneYet");
+      btn.textContent = t("schedSetUp"); btn.dataset.mode = "setup";
+      return;
+    }
+    var ids = (sched[todayDayId()] || []).filter(function(id){ return muscleById(id); });
+    if(!ids.length){
+      chips.innerHTML = '<span class="sched-chip rest">' + esc(t("schedRest")) + "</span>";
+      text.textContent = t("schedRestToday");
+      btn.textContent = t("schedTitle"); btn.dataset.mode = "schedule";
+      return;
+    }
+    chips.innerHTML = ids.map(function(id){
+      var m = muscleById(id);
+      return '<span class="sched-chip">' + esc(m.emoji) + " " + esc(muscleName(m)) + "</span>";
+    }).join("");
+    text.textContent = t("schedTodayIs").replace("{muscles}",
+      ids.map(function(id){ return muscleName(muscleById(id)); }).join(" + "));
+    btn.textContent = t("schedStartToday"); btn.dataset.mode = "start";
+    btn.dataset.first = ids[0];
+  }
 
   /* ----- progress: stats, charts, PRs, history, water, body weight ----- */
   function workoutVolume(w){
@@ -2213,6 +3208,18 @@ var I18N = {
   document.getElementById("todayStartBtn").addEventListener("click", function(){
     startTemplate(suggestedTemplate()); showView("workouts");
   });
+  document.getElementById("todayScheduleBtn").addEventListener("click", function(){
+    var mode = this.dataset.mode;
+    showView("workouts");
+    if(mode === "start" && this.dataset.first){
+      setTimeout(function(){ openMuscle(document.getElementById("todayScheduleBtn").dataset.first, true); }, 60);
+    } else {
+      setTimeout(function(){
+        var el = document.getElementById("scheduleSection");
+        if(el) el.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+      }, 60);
+    }
+  });
   document.getElementById("todayBwSave").addEventListener("click", function(){
     var v = parseFloat(document.getElementById("todayBwInput").value);
     if(!v || v < 20 || v > 1100) return;
@@ -2252,7 +3259,7 @@ var I18N = {
   document.getElementById("pfInstallBtn").addEventListener("click", promptInstall);
   document.getElementById("pfExportBtn").addEventListener("click", function(){
     var data = {};
-    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_unit"]
+    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_unit","coach_schedule","coach_custom_muscles","coach_custom_exercises"]
       .forEach(function(k){ data[k] = lsGet(k, null); });
     var blob = new Blob([JSON.stringify(data, null, 2)], {type:"application/json"});
     var a = document.createElement("a");
@@ -2262,14 +3269,15 @@ var I18N = {
   });
   document.getElementById("pfClearBtn").addEventListener("click", function(){
     if(!confirm(t("pfClearConfirm"))) return;
-    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_draft"]
+    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_draft","coach_schedule","coach_custom_muscles","coach_custom_exercises"]
       .forEach(function(k){ try{ localStorage.removeItem(k); }catch(e){} });
-    session = {exercises:[]};
+    session = {exercises:[]}; selectedMuscle = null;
     renderApp(); renderToday(); appToast(t("pfCleared"));
   });
 
   function renderApp(){
     renderTemplates(); renderExSelect(); renderSession();
+    renderMuscles(); renderSchedule(); renderTodaySchedule();
     renderProgress(); renderProfile(); renderToday(); renderTodayExtras();
   }
   if(!routeFromHash()) showView("today", false);
