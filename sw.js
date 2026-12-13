@@ -1,14 +1,14 @@
 /* THE / COACH App service worker — offline app shell.
    Bump VERSION on every deploy that changes cached files. */
-var VERSION = "coach-app-v4";
+var VERSION = "coach-app-v5";
 var SHELL_CACHE = VERSION + "-shell";
 var RUNTIME_CACHE = VERSION + "-runtime";
 var SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=4",
-  "./app.js?v=4",
-  "./config.js?v=4",
+  "./styles.css?v=5",
+  "./app.js?v=5",
+  "./config.js?v=5",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

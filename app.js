@@ -459,7 +459,7 @@ var I18N = {
   "coachRegen": "New code",
   "coachNote": "Note from Dahlia (optional)",
   "coachNotePh": "e.g. We start Monday — proud of you already!",
-  "coachExpiry": "Expiry date (optional)",
+  "coachExpiry": "Expiry date",
   "coachSchedule": "Weekly schedule",
   "coachGenerate": "Generate invite link ✨",
   "coachLink": "Invite link",
@@ -489,6 +489,38 @@ var I18N = {
   "subUpdated": "Schedule updated",
   "subLock": "Lock app 🔒",
   "subDemo": "Demo access",
+  "subEndedT": "Subscription ended 🔒",
+  "subEndedP": "Message Dahlia on Snapchat to renew, then tap her new link.",
+  "subEndedHint": "Your workouts and data are saved — nothing is deleted.",
+  "subRenewSnap": "Message Dahlia on Snapchat",
+  "subBannerP": "Your subscription ends in {n} days — message Dahlia to renew 💌",
+  "subBannerToday": "Your subscription ends today — message Dahlia to renew 💌",
+  "subDaysLeft": "Days left",
+  "subDaysLeftVal": "{n} days left",
+  "subEndsToday": "Ends today",
+  "subExpired": "Expired 🔒",
+  "subSoon": "Expiring soon ⏳",
+  "inviteRenewedT": "Subscription renewed 🎉",
+  "coachSubLength": "Subscription length",
+  "coachPresetDays": "{n} days",
+  "coachCustomDate": "Or pick an exact expiry date",
+  "coachRenew": "Renew +30d",
+  "coachExpireNow": "Expire now",
+  "coachExpireConfirm": "Expire this client now? Send them the updated link so their app locks. Their data stays saved.",
+  "coachBadgeActive": "Active",
+  "coachBadgeSoon": "Expiring soon",
+  "coachBadgeExpired": "Expired",
+  "coachAccessUntil": "Access until {date}",
+  "coachRenewedToast": "Renewed 🎉 Send the updated link",
+  "coachExpiredToast": "Expired 🔒 Send the updated link",
+  "coachTrial": "1-day trial 🎁",
+  "coachCustomDays": "Custom days (1–365)",
+  "coachRenewDays": "Renew by days",
+  "coachRenewBtn": "Renew +{n} days",
+  "inviteTrialT": "Your free trial 🎁",
+  "inviteTrialP": "Welcome, {name}! Your free trial ends {date} — enjoy, then message Dahlia to continue.",
+  "subTrial": "Free trial 🎁",
+  "subTrialBanner": "Your free trial ends today — message Dahlia to continue 💌",
   "inviteWeek": "Your week"
  },
  "es": {
@@ -937,7 +969,7 @@ var I18N = {
   "coachRegen": "Código nuevo",
   "coachNote": "Nota de Dahlia (opcional)",
   "coachNotePh": "p. ej. Empezamos el lunes, ¡ya estoy orgullosa!",
-  "coachExpiry": "Fecha de caducidad (opcional)",
+  "coachExpiry": "Fecha de caducidad",
   "coachSchedule": "Horario semanal",
   "coachGenerate": "Generar enlace de invitación ✨",
   "coachLink": "Enlace de invitación",
@@ -967,6 +999,38 @@ var I18N = {
   "subUpdated": "Horario actualizado",
   "subLock": "Bloquear app 🔒",
   "subDemo": "Acceso demo",
+  "subEndedT": "Suscripción terminada 🔒",
+  "subEndedP": "Escribe a Dahlia en Snapchat para renovar y toca su nuevo enlace.",
+  "subEndedHint": "Tus entrenamientos y datos están guardados, nada se borra.",
+  "subRenewSnap": "Escribir a Dahlia en Snapchat",
+  "subBannerP": "Tu suscripción termina en {n} días: escribe a Dahlia para renovar 💌",
+  "subBannerToday": "Tu suscripción termina hoy: escribe a Dahlia para renovar 💌",
+  "subDaysLeft": "Días restantes",
+  "subDaysLeftVal": "Quedan {n} días",
+  "subEndsToday": "Termina hoy",
+  "subExpired": "Caducada 🔒",
+  "subSoon": "Caduca pronto ⏳",
+  "inviteRenewedT": "¡Suscripción renovada! 🎉",
+  "coachSubLength": "Duración de la suscripción",
+  "coachPresetDays": "{n} días",
+  "coachCustomDate": "O elige una fecha exacta",
+  "coachRenew": "Renovar +30d",
+  "coachExpireNow": "Caducar ahora",
+  "coachExpireConfirm": "¿Caducar a esta clienta ahora? Envíale el enlace actualizado para bloquear su app. Sus datos se guardan.",
+  "coachBadgeActive": "Activa",
+  "coachBadgeSoon": "Caduca pronto",
+  "coachBadgeExpired": "Caducada",
+  "coachAccessUntil": "Acceso hasta {date}",
+  "coachRenewedToast": "Renovada 🎉 Envía el enlace actualizado",
+  "coachExpiredToast": "Caducada 🔒 Envía el enlace actualizado",
+  "coachTrial": "Prueba de 1 día 🎁",
+  "coachCustomDays": "Días personalizados (1–365)",
+  "coachRenewDays": "Renovar por días",
+  "coachRenewBtn": "Renovar +{n} días",
+  "inviteTrialT": "Tu prueba gratis 🎁",
+  "inviteTrialP": "¡Hola, {name}! Tu prueba gratis termina el {date}: disfrútala y escribe a Dahlia para seguir.",
+  "subTrial": "Prueba gratis 🎁",
+  "subTrialBanner": "Tu prueba gratis termina hoy: escribe a Dahlia para seguir 💌",
   "inviteWeek": "Tu semana"
  },
  "fr": {
@@ -1415,7 +1479,7 @@ var I18N = {
   "coachRegen": "Nouveau code",
   "coachNote": "Mot de Dahlia (facultatif)",
   "coachNotePh": "ex. On commence lundi — déjà fière de toi !",
-  "coachExpiry": "Date d'expiration (facultatif)",
+  "coachExpiry": "Date d'expiration",
   "coachSchedule": "Programme hebdomadaire",
   "coachGenerate": "Générer le lien d'invitation ✨",
   "coachLink": "Lien d'invitation",
@@ -1445,6 +1509,38 @@ var I18N = {
   "subUpdated": "Programme mis à jour",
   "subLock": "Verrouiller l'app 🔒",
   "subDemo": "Accès démo",
+  "subEndedT": "Abonnement terminé 🔒",
+  "subEndedP": "Écris à Dahlia sur Snapchat pour renouveler, puis touche son nouveau lien.",
+  "subEndedHint": "Tes entraînements et données sont conservés, rien n'est supprimé.",
+  "subRenewSnap": "Écrire à Dahlia sur Snapchat",
+  "subBannerP": "Ton abonnement se termine dans {n} jours — écris à Dahlia pour renouveler 💌",
+  "subBannerToday": "Ton abonnement se termine aujourd'hui — écris à Dahlia pour renouveler 💌",
+  "subDaysLeft": "Jours restants",
+  "subDaysLeftVal": "Plus que {n} jours",
+  "subEndsToday": "Se termine aujourd'hui",
+  "subExpired": "Expiré 🔒",
+  "subSoon": "Expire bientôt ⏳",
+  "inviteRenewedT": "Abonnement renouvelé 🎉",
+  "coachSubLength": "Durée de l'abonnement",
+  "coachPresetDays": "{n} jours",
+  "coachCustomDate": "Ou choisis une date exacte",
+  "coachRenew": "Renouveler +30j",
+  "coachExpireNow": "Expirer maintenant",
+  "coachExpireConfirm": "Expirer cette cliente maintenant ? Envoie-lui le lien mis à jour pour verrouiller son app. Ses données restent conservées.",
+  "coachBadgeActive": "Actif",
+  "coachBadgeSoon": "Expire bientôt",
+  "coachBadgeExpired": "Expiré",
+  "coachAccessUntil": "Accès jusqu'au {date}",
+  "coachRenewedToast": "Renouvelé 🎉 Envoie le lien mis à jour",
+  "coachExpiredToast": "Expiré 🔒 Envoie le lien mis à jour",
+  "coachTrial": "Essai 1 jour 🎁",
+  "coachCustomDays": "Jours personnalisés (1–365)",
+  "coachRenewDays": "Renouveler de (jours)",
+  "coachRenewBtn": "Renouveler +{n} jours",
+  "inviteTrialT": "Ton essai gratuit 🎁",
+  "inviteTrialP": "Bienvenue, {name} ! Ton essai gratuit se termine le {date} — profites-en, puis écris à Dahlia pour continuer.",
+  "subTrial": "Essai gratuit 🎁",
+  "subTrialBanner": "Ton essai gratuit se termine aujourd'hui — écris à Dahlia pour continuer 💌",
   "inviteWeek": "Ta semaine"
  },
  "pt": {
@@ -1893,7 +1989,7 @@ var I18N = {
   "coachRegen": "Novo código",
   "coachNote": "Nota da Dahlia (opcional)",
   "coachNotePh": "ex. Começamos segunda — já tenho orgulho!",
-  "coachExpiry": "Data de validade (opcional)",
+  "coachExpiry": "Data de validade",
   "coachSchedule": "Horário semanal",
   "coachGenerate": "Gerar link de convite ✨",
   "coachLink": "Link de convite",
@@ -1923,6 +2019,38 @@ var I18N = {
   "subUpdated": "Horário atualizado",
   "subLock": "Bloquear app 🔒",
   "subDemo": "Acesso demo",
+  "subEndedT": "Subscrição terminada 🔒",
+  "subEndedP": "Fala com a Dahlia no Snapchat para renovar e toca no novo link dela.",
+  "subEndedHint": "Os teus treinos e dados estão guardados — nada é apagado.",
+  "subRenewSnap": "Falar com a Dahlia no Snapchat",
+  "subBannerP": "A tua subscrição termina em {n} dias — fala com a Dahlia para renovar 💌",
+  "subBannerToday": "A tua subscrição termina hoje — fala com a Dahlia para renovar 💌",
+  "subDaysLeft": "Dias restantes",
+  "subDaysLeftVal": "Faltam {n} dias",
+  "subEndsToday": "Termina hoje",
+  "subExpired": "Expirada 🔒",
+  "subSoon": "Expira em breve ⏳",
+  "inviteRenewedT": "Subscrição renovada 🎉",
+  "coachSubLength": "Duração da subscrição",
+  "coachPresetDays": "{n} dias",
+  "coachCustomDate": "Ou escolhe uma data exata",
+  "coachRenew": "Renovar +30d",
+  "coachExpireNow": "Expirar agora",
+  "coachExpireConfirm": "Expirar esta cliente agora? Envia-lhe o link atualizado para bloquear a app. Os dados ficam guardados.",
+  "coachBadgeActive": "Ativa",
+  "coachBadgeSoon": "Expira em breve",
+  "coachBadgeExpired": "Expirada",
+  "coachAccessUntil": "Acesso até {date}",
+  "coachRenewedToast": "Renovada 🎉 Envia o link atualizado",
+  "coachExpiredToast": "Expirada 🔒 Envia o link atualizado",
+  "coachTrial": "Teste de 1 dia 🎁",
+  "coachCustomDays": "Dias personalizados (1–365)",
+  "coachRenewDays": "Renovar por dias",
+  "coachRenewBtn": "Renovar +{n} dias",
+  "inviteTrialT": "O teu teste grátis 🎁",
+  "inviteTrialP": "Bem-vinda, {name}! O teu teste grátis termina a {date} — aproveita e fala com a Dahlia para continuar.",
+  "subTrial": "Teste grátis 🎁",
+  "subTrialBanner": "O teu teste grátis termina hoje — fala com a Dahlia para continuar 💌",
   "inviteWeek": "A sua semana"
  }
 };
@@ -2705,6 +2833,7 @@ var I18N = {
       document.getElementById("sendAgainBtn").style.display = p.done ? "" : "none";
     } else pa.hidden = true;
     if(typeof renderNamePrompt === "function") renderNamePrompt();
+    if(typeof renderSubBanner === "function") renderSubBanner();
   }
   document.getElementById("checkinBtn").addEventListener("click", function(){
     var list = checkins(), today = dayKey(new Date());
@@ -3822,13 +3951,23 @@ var I18N = {
       [t("pfWeight"), wKg ? toDisplay(wKg) + " " + unit : null]
     ];
     var subRec = subscriberData();
+    var subDl = subRec && subRec.source !== "demo" ? daysLeft(subRec.exp) : null;
+    var subStatusTxt = !subRec ? "" :
+      subRec.source === "demo" ? t("subDemo") :
+      subDl !== null && subDl < 0 ? t("subExpired") :
+      subRec.trial ? t("subTrial") :
+      subDl !== null && subDl <= 5 ? t("subSoon") : t("subActive");
     var subHTML = subRec ? '<h3 class="pf-summary-h">' + esc(t("subTitle")) + "</h3>" +
       '<div class="pr-row"><span>' + esc(t("subTitle")) + "</span><b>" +
-        esc(subRec.source === "demo" ? t("subDemo") : t("subActive")) + "</b></div>" +
+        esc(subStatusTxt) + "</b></div>" +
       '<div class="pr-row"><span>' + esc(t("subCode")) + "</span><b>" +
         esc(subRec.code || "—") + "</b></div>" +
       '<div class="pr-row"><span>' + esc(t("subExpires")) + "</span><b>" +
         esc(subRec.exp || t("subNoExpiry")) + "</b></div>" +
+      (subDl !== null ? '<div class="pr-row"><span>' + esc(t("subDaysLeft")) +
+        "</span><b>" + esc(subDl < 0 ? t("subExpired") :
+          subDl === 0 ? t("subEndsToday") :
+          t("subDaysLeftVal").replace("{n}", subDl)) + "</b></div>" : "") +
       (subRec.updatedAt ? '<div class="pr-row"><span>' + esc(t("subUpdated")) +
         "</span><b>" + esc(fmtDate(subRec.updatedAt)) + "</b></div>" : "") +
       (subRec.note ? '<p class="invite-note"><b>' + esc(t("inviteNoteFrom")) +
@@ -4385,6 +4524,32 @@ var I18N = {
   function inviteExpired(exp){
     return !!exp && dayKey(new Date()) > exp;
   }
+  /* Subscription dates are day keys (YYYY-MM-DD); exp is the LAST
+     active day, so the app locks the morning after. */
+  function parseDayKey(key){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(key || ""));
+    if(!m) return null;
+    return new Date(+m[1], +m[2] - 1, +m[3]);
+  }
+  function addDaysKey(baseKey, days){
+    var d = parseDayKey(baseKey) || new Date();
+    d.setDate(d.getDate() + days);
+    return dayKey(d);
+  }
+  function daysLeft(exp){
+    var end = parseDayKey(exp);
+    if(!end) return null;
+    var today = parseDayKey(dayKey(new Date()));
+    return Math.round((end - today) / 86400000);
+  }
+  function subStatusOf(exp){
+    var dl = daysLeft(exp);
+    if(dl === null) return "active";
+    if(dl < 0) return "expired";
+    if(dl <= 5) return "soon";
+    return "active";
+  }
+  function isDemoSub(s){ return !!(s && s.source === "demo"); }
   function fmtDate(ts){
     try{ return new Date(ts).toLocaleDateString(LANG); }
     catch(e){ return new Date(ts).toISOString().slice(0, 10); }
@@ -4401,13 +4566,25 @@ var I18N = {
     }).join("");
   }
   function importInvite(payload){
+    var prev = subscriberData();
     if(inviteExpired(payload.exp)){
-      showLock(t("lockExpired"));
+      /* Revocation / lapsed invite: lock, but NEVER delete data.
+         Only overwrite the stored record for the same client (or a
+         fresh device) so a stray old link can't clobber someone else. */
+      if(!prev || prev.code === payload.c){
+        saveSubscriber({
+          name: payload.n, code: payload.c, exp: payload.exp || "",
+          note: payload.note || "", updatedAt: payload.u || Date.now(),
+          unlocked: false, source: "invite", trial: !!payload.tr
+        });
+        showLock("", "ended");
+      } else showLock(t("lockExpired"));
       return false;
     }
-    var prev = subscriberData();
     var isUpdate = !!(prev && prev.code === payload.c &&
       (payload.u || 0) > (prev.updatedAt || 0));
+    var isRenewal = !!(prev && prev.code === payload.c && prev.exp &&
+      payload.exp && payload.exp > prev.exp);
     var sched = {};
     DAYS.forEach(function(d){
       sched[d] = ((payload.s || {})[d] || []).filter(function(id){
@@ -4415,21 +4592,28 @@ var I18N = {
       });
     });
     lsSet("coach_schedule", sched);
-    saveProfileData({
+    /* Renewal must never clobber the client's own profile (name,
+       photo, height, goal...). Only first import / schedule updates
+       from Dahlia set profile fields. */
+    if(!isRenewal) saveProfileData({
       name: payload.n, goal: payload.g || "", level: payload.l || "",
       days: payload.d || ""
     });
     saveSubscriber({
       name: payload.n, code: payload.c, exp: payload.exp || "",
       note: payload.note || "", updatedAt: payload.u || Date.now(),
-      unlocked: true, source: "invite"
+      unlocked: true, source: "invite", trial: !!payload.tr
     });
     hideLock();
     renderApp();
     openSheet(function(body){
       sheetHead(body,
-        isUpdate ? t("inviteUpdatedT") : t("inviteWelcomeT"),
-        t("inviteWelcomeP").replace("{name}", payload.n));
+        payload.tr ? t("inviteTrialT") :
+          isRenewal ? t("inviteRenewedT") :
+          (isUpdate ? t("inviteUpdatedT") : t("inviteWelcomeT")),
+        payload.tr ? t("inviteTrialP").replace("{name}", payload.n)
+            .replace("{date}", payload.exp || "") :
+          t("inviteWelcomeP").replace("{name}", payload.n));
       if(payload.note){
         var note = document.createElement("p"); note.className = "invite-note";
         note.innerHTML = "<b>" + esc(t("inviteNoteFrom")) + "</b> " + esc(payload.note);
@@ -4464,15 +4648,56 @@ var I18N = {
     return true;
   }
   var lockAttempts = 0;
-  function showLock(errorMsg){
+  function showLock(errorMsg, mode){
     var el = document.getElementById("lockScreen");
     if(!el) return;
     el.hidden = false;
     document.body.classList.add("locked");
+    var ended = mode === "ended";
+    el.classList.toggle("lock-ended", ended);
+    var title = document.getElementById("lockTitle"),
+        sub = document.getElementById("lockSub"),
+        hint = document.getElementById("lockHint"),
+        snap = document.getElementById("lockSnapBtn");
+    if(title) title.textContent = ended ? t("subEndedT") : t("lockTitle");
+    if(sub) sub.textContent = ended ? t("subEndedP") : t("lockSub");
+    if(hint) hint.textContent = ended ? t("subEndedHint") : t("lockHint");
+    if(snap){
+      snap.hidden = !ended;
+      snap.href = CONFIG.snapchatUrl;
+      snap.textContent = t("subRenewSnap");
+    }
     var err = document.getElementById("lockError");
     if(err) err.textContent = errorMsg || "";
-    var hint = document.getElementById("lockAttempts");
-    if(hint) hint.hidden = lockAttempts < 3;
+    var att = document.getElementById("lockAttempts");
+    if(att) att.hidden = ended || lockAttempts < 3;
+  }
+  /* Expiry enforcement: checked on load, focus, visibility return and
+     hourly while open. Demo access never expires. Data is preserved. */
+  function checkExpiry(){
+    if(coachSession) return true;
+    var s = subscriberData();
+    if(s && !isDemoSub(s) && inviteExpired(s.exp)){
+      if(s.unlocked) saveSubscriber({unlocked: false});
+      showLock("", "ended");
+      return false;
+    }
+    return true;
+  }
+  function renderSubBanner(){
+    var el = document.getElementById("subBanner");
+    if(!el) return;
+    var s = subscriberData();
+    var dl = (s && !isDemoSub(s) && s.unlocked) ? daysLeft(s.exp) : null;
+    var show = dl !== null && dl >= 0 && (s.trial ? dl === 0 : dl <= 5);
+    el.hidden = !show;
+    if(!show) return;
+    var txt = document.getElementById("subBannerText"),
+        btn = document.getElementById("subBannerBtn");
+    if(txt) txt.textContent = s.trial ? t("subTrialBanner") :
+      dl === 0 ? t("subBannerToday") :
+      t("subBannerP").replace("{n}", dl);
+    if(btn){ btn.href = CONFIG.snapchatUrl; btn.textContent = t("subRenewSnap"); }
   }
   function hideLock(){
     var el = document.getElementById("lockScreen");
@@ -4488,7 +4713,8 @@ var I18N = {
   function isUnlocked(){
     if(coachSession) return true;
     var s = subscriberData();
-    return !!(s && s.unlocked && !inviteExpired(s.exp));
+    if(!s || !s.unlocked) return false;
+    return isDemoSub(s) || !inviteExpired(s.exp);
   }
   function tryUnlock(raw){
     var text = String(raw || "").trim();
@@ -4505,7 +4731,7 @@ var I18N = {
       return true;
     }
     if(s && s.code && code === String(s.code).toUpperCase()){
-      if(inviteExpired(s.exp)){ showLock(t("lockExpired")); return false; }
+      if(!isDemoSub(s) && inviteExpired(s.exp)){ showLock("", "ended"); return false; }
       saveSubscriber({unlocked: true});
       hideLock(); renderApp();
       return true;
@@ -4532,6 +4758,11 @@ var I18N = {
     });
   })();
   window.addEventListener("hashchange", function(){ tryInviteFromHash(); });
+  window.addEventListener("focus", function(){ checkExpiry(); renderSubBanner(); });
+  document.addEventListener("visibilitychange", function(){
+    if(!document.hidden){ checkExpiry(); renderSubBanner(); }
+  });
+  setInterval(function(){ checkExpiry(); renderSubBanner(); }, 3600000);
 
   /* ----- coach/admin mode (Dahlia) ----- */
   function genClientCode(){
@@ -4573,7 +4804,12 @@ var I18N = {
   var adminState = null;
   function blankAdmin(){
     var sched = {}; DAYS.forEach(function(d){ sched[d] = []; });
-    return {editingId: null, code: genClientCode(), schedule: sched};
+    return {editingId: null, code: genClientCode(), schedule: sched,
+      subDays: 30, trial: false};
+  }
+  function clampDays(n){
+    n = Math.round(Number(n) || 0);
+    return Math.min(365, Math.max(1, n));
   }
   function openCoachAdmin(){
     if(!adminState) adminState = blankAdmin();
@@ -4588,21 +4824,36 @@ var I18N = {
         list.innerHTML = clients.length ? "" :
           '<p class="tool-sub">' + esc(t("coachNoClients")) + "</p>";
         clients.forEach(function(c){
+          var st = subStatusOf(c.exp);
           var row = document.createElement("div"); row.className = "coach-client-row";
-          row.innerHTML = "<div><b>" + esc(c.name) + "</b><small>" + esc(c.code) +
-            " · " + esc(t("coachUpdated").replace("{date}", fmtDate(c.updatedAt))) +
+          row.innerHTML = "<div><b>" + esc(c.name) + "</b>" +
+            '<span class="sub-badge sub-badge-' + st + '">' +
+              esc(c.trial && st !== "expired" ? t("subTrial") :
+                t(st === "expired" ? "coachBadgeExpired" :
+                  st === "soon" ? "coachBadgeSoon" : "coachBadgeActive")) +
+            "</span><small>" + esc(c.code) + " · " +
+            esc(c.exp ? t("coachAccessUntil").replace("{date}", c.exp)
+                      : t("subNoExpiry")) + " · " +
+            esc(t("coachUpdated").replace("{date}", fmtDate(c.updatedAt))) +
             "</small></div>";
-          var edit = document.createElement("button"); edit.type = "button";
-          edit.className = "mini-btn"; edit.textContent = t("coachEdit");
-          edit.addEventListener("click", function(){ loadClient(c); });
-          var del = document.createElement("button"); del.type = "button";
-          del.className = "mini-btn danger"; del.textContent = t("coachDelete");
-          del.addEventListener("click", function(){
+          function mini(label, cls, fn){
+            var b = document.createElement("button"); b.type = "button";
+            b.className = "mini-btn" + (cls ? " " + cls : "");
+            b.textContent = label;
+            b.addEventListener("click", fn);
+            row.appendChild(b); return b;
+          }
+          mini(t("coachEdit"), "", function(){ loadClient(c); });
+          mini(t("coachRenew"), "", function(){ renewClient(c, 30); });
+          mini(t("coachExpireNow"), "danger", function(){
+            if(!confirm(t("coachExpireConfirm"))) return;
+            expireClient(c);
+          });
+          mini(t("coachDelete"), "danger", function(){
             if(!confirm(t("coachDeleteConfirm"))) return;
             lsSet("coach_clients", coachClients().filter(function(x){ return x.id !== c.id; }));
             paintList();
           });
-          row.appendChild(edit); row.appendChild(del);
           list.appendChild(row);
         });
       }
@@ -4656,9 +4907,83 @@ var I18N = {
       noteInput.className = "sheet-input coach-note"; noteInput.rows = 2;
       noteInput.maxLength = 240; noteInput.placeholder = t("coachNotePh");
       field(t("coachNote"), noteInput);
+      /* Subscription length: presets (incl. 1-day trial), custom days
+         1-365, or exact date. Default 30 days from creation. */
+      var presetRow = document.createElement("div");
+      presetRow.className = "coach-presets"; presetRow.id = "coachPresets";
+      var presetBtns = [];
+      [1, 7, 30, 60, 90].forEach(function(n){
+        var b = document.createElement("button"); b.type = "button";
+        b.className = "coach-preset"; b.dataset.days = n;
+        b.textContent = n === 1 ? t("coachTrial") :
+          t("coachPresetDays").replace("{n}", n);
+        b.addEventListener("click", function(){ setSubDays(n, n === 1); });
+        presetBtns.push(b); presetRow.appendChild(b);
+      });
+      field(t("coachSubLength"), presetRow);
+      var customDays = document.createElement("input");
+      customDays.className = "sheet-input"; customDays.type = "number";
+      customDays.min = 1; customDays.max = 365; customDays.step = 1;
+      customDays.inputMode = "numeric"; customDays.id = "coachCustomDays";
+      customDays.placeholder = "30";
+      customDays.addEventListener("input", function(){
+        if(customDays.value === "") return;
+        setSubDays(clampDays(customDays.value), false, true);
+      });
+      customDays.addEventListener("change", function(){
+        if(customDays.value !== "") customDays.value = clampDays(customDays.value);
+      });
+      field(t("coachCustomDays"), customDays);
       var expInput = document.createElement("input");
       expInput.className = "sheet-input"; expInput.type = "date";
-      field(t("coachExpiry"), expInput);
+      expInput.id = "coachExpInput";
+      expInput.addEventListener("change", function(){
+        adminState.subDays = null; adminState.trial = false;
+        paintPresets();
+      });
+      field(t("coachCustomDate") + " · " + t("coachExpiry"), expInput);
+      function paintPresets(){
+        presetBtns.forEach(function(b){
+          b.classList.toggle("on", adminState.subDays === +b.dataset.days);
+          b.setAttribute("aria-pressed", adminState.subDays === +b.dataset.days);
+        });
+      }
+      function setSubDays(n, trial, fromCustom){
+        adminState.subDays = n;
+        adminState.trial = !!trial;
+        expInput.value = addDaysKey(dayKey(new Date()), n - 1);
+        if(!fromCustom) customDays.value = "";
+        paintPresets();
+      }
+      /* Renew by custom days (from today or current expiry, whichever
+         is later), then regenerate the invite to share. */
+      var renewRow = document.createElement("div"); renewRow.className = "coach-code-row";
+      var renewDays = document.createElement("input");
+      renewDays.className = "sheet-input"; renewDays.type = "number";
+      renewDays.min = 1; renewDays.max = 365; renewDays.step = 1;
+      renewDays.inputMode = "numeric"; renewDays.id = "coachRenewDays";
+      renewDays.value = 30;
+      var renewBtn = document.createElement("button"); renewBtn.type = "button";
+      renewBtn.className = "btn btn-line"; renewBtn.id = "coachRenewBtn";
+      function paintRenewBtn(){
+        renewBtn.textContent = t("coachRenewBtn")
+          .replace("{n}", clampDays(renewDays.value || 30));
+      }
+      renewDays.addEventListener("input", paintRenewBtn);
+      renewBtn.addEventListener("click", function(){
+        var n = clampDays(renewDays.value || 30);
+        renewDays.value = n;
+        expInput.value = expInput.value && expInput.value >= dayKey(new Date())
+          ? addDaysKey(expInput.value, n)
+          : addDaysKey(dayKey(new Date()), n - 1);
+        adminState.subDays = null; adminState.trial = false;
+        paintPresets();
+        generateInvite();
+        appToast(t("coachRenewedToast"));
+      });
+      paintRenewBtn();
+      renewRow.appendChild(renewDays); renewRow.appendChild(renewBtn);
+      field(t("coachRenewDays"), renewRow);
 
       var schedH = document.createElement("p"); schedH.className = "sheet-label";
       schedH.textContent = t("coachSchedule"); form.appendChild(schedH);
@@ -4692,6 +5017,7 @@ var I18N = {
       }
       function loadClient(c){
         adminState = {editingId: c.id, code: c.code,
+          subDays: c.subDays || null, trial: !!c.trial,
           schedule: JSON.parse(JSON.stringify(c.schedule || {}))};
         DAYS.forEach(function(d){ if(!adminState.schedule[d]) adminState.schedule[d] = []; });
         nameInput.value = c.name || "";
@@ -4699,7 +5025,9 @@ var I18N = {
         regen.disabled = true;
         goalSel.value = c.goal || ""; levelSel.value = c.level || "";
         daysSel.value = c.days || ""; noteInput.value = c.note || "";
-        expInput.value = c.exp || "";
+        expInput.value = c.exp || addDaysKey(dayKey(new Date()), 29);
+        customDays.value = "";
+        paintPresets();
         paintSchedule();
         form.scrollIntoView({behavior: reduced ? "auto" : "smooth", block: "start"});
       }
@@ -4708,10 +5036,15 @@ var I18N = {
         nameInput.value = ""; codeInput.value = adminState.code;
         regen.disabled = false;
         goalSel.value = ""; levelSel.value = ""; daysSel.value = "";
-        noteInput.value = ""; expInput.value = "";
+        noteInput.value = ""; customDays.value = "";
+        expInput.value = addDaysKey(dayKey(new Date()), 29);
+        paintPresets();
         linkOut.value = ""; paintSchedule();
       });
       paintList(); paintSchedule();
+      if(!expInput.value)
+        expInput.value = addDaysKey(dayKey(new Date()), (adminState.subDays || 30) - 1);
+      paintPresets();
 
       var gen = document.createElement("button"); gen.type = "button";
       gen.className = "btn btn-terra tool-btn sheet-save"; gen.id = "coachGenBtn";
@@ -4740,6 +5073,7 @@ var I18N = {
           "training schedule. Tap this link to open your app — your workouts " +
           "are already set up for you:\n" + link +
           "\nYour client code: " + adminState.code +
+          (expInput.value ? "\nAccess until: " + expInput.value : "") +
           "\nSee you in training! — Dahlia";
       }
       var copyLink = document.createElement("button"); copyLink.type = "button";
@@ -4766,7 +5100,33 @@ var I18N = {
       var localNote = document.createElement("p"); localNote.className = "tool-note";
       localNote.textContent = t("coachLocalNote"); body.appendChild(localNote);
 
-      gen.addEventListener("click", function(){
+      function saveClientRecord(c){
+        var clients = coachClients();
+        var idx = clients.findIndex(function(x){ return x.id === c.id; });
+        if(idx >= 0) clients[idx] = c; else clients.push(c);
+        lsSet("coach_clients", clients);
+      }
+      function renewClient(c, n){
+        var today = dayKey(new Date());
+        c.exp = c.exp && c.exp >= today
+          ? addDaysKey(c.exp, clampDays(n))
+          : addDaysKey(today, clampDays(n) - 1);
+        c.trial = false; c.subDays = null; c.updatedAt = Date.now();
+        saveClientRecord(c);
+        loadClient(c);
+        generateInvite();
+        appToast(t("coachRenewedToast"));
+      }
+      function expireClient(c){
+        c.exp = addDaysKey(dayKey(new Date()), -1);
+        c.trial = false; c.subDays = null; c.updatedAt = Date.now();
+        saveClientRecord(c);
+        loadClient(c);
+        generateInvite();
+        appToast(t("coachExpiredToast"));
+      }
+      gen.addEventListener("click", function(){ generateInvite(); });
+      function generateInvite(){
         var name = nameInput.value.trim();
         if(!name){ appToast(t("coachNameRequired")); nameInput.focus(); return; }
         var now = Date.now();
@@ -4775,7 +5135,8 @@ var I18N = {
           name: name, code: adminState.code,
           goal: goalSel.value || "", level: levelSel.value || "",
           days: daysSel.value || "", note: noteInput.value.trim(),
-          exp: expInput.value || "",
+          exp: expInput.value || addDaysKey(dayKey(new Date()), 29),
+          subDays: adminState.subDays || null, trial: !!adminState.trial,
           schedule: JSON.parse(JSON.stringify(adminState.schedule)),
           createdAt: now, updatedAt: now
         };
@@ -4789,14 +5150,15 @@ var I18N = {
         var payload = {
           v: 1, n: client.name, c: client.code, s: client.schedule,
           g: client.goal, l: client.level, d: client.days,
-          note: client.note, exp: client.exp, u: now
+          note: client.note, exp: client.exp, u: now,
+          tr: client.trial ? 1 : 0
         };
         var base = location.origin + location.pathname;
         linkOut.value = base + "#invite=" + encodeInvite(payload);
         paintList();
         appToast(t("coachSavedClient"));
         if(navigator.vibrate) navigator.vibrate(30);
-      });
+      }
     });
   }
   function initLock(){
@@ -4804,7 +5166,11 @@ var I18N = {
     if(isUnlocked()) hideLock();
     else {
       var s = subscriberData();
-      showLock(s && s.unlocked && inviteExpired(s.exp) ? t("lockExpired") : "");
+      if(s && !isDemoSub(s) && inviteExpired(s.exp)){
+        if(s.unlocked) saveSubscriber({unlocked: false});
+        showLock("", "ended");
+      }
+      else showLock("");
     }
     if(/[?&]coach\b/.test(location.search) && !coachSession)
       setTimeout(openCoachPin, 350);
@@ -4829,6 +5195,15 @@ var I18N = {
     renderGuidedInstant();
     renderTools();
     renderApp();
+    /* applyLang rewrites data-i18n nodes (lock title/sub/hint), so
+       re-apply the ended-mode lock copy in the new language. */
+    var lockEl = document.getElementById("lockScreen");
+    if(lockEl && !lockEl.hidden){
+      var errEl = document.getElementById("lockError");
+      showLock(errEl ? errEl.textContent : "",
+        lockEl.classList.contains("lock-ended") ? "ended" : "");
+    }
+    renderSubBanner();
   };
   document.querySelectorAll(".lang-switch button").forEach(function(b){
     b.addEventListener("click", function(){ applyLang(b.dataset.lang); });

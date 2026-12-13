@@ -1525,3 +1525,20 @@ html[data-theme="dark"] .coach-muscle-chip{background:#141110}
 .coach-actions{display:grid;gap:9px;margin-top:14px}
 .coach-actions .btn{min-height:52px;justify-content:center}
 @media(prefers-reduced-motion:reduce){.lock-card{animation:none}.coach-muscle-chip{transition:none}}
+
+/* Subscription expiry / renewal */
+.sub-banner{background:linear-gradient(160deg,rgba(237,162,124,.45),var(--card) 70%);border-color:rgba(199,80,43,.35)}
+.sub-banner p{font-weight:800;line-height:1.55;margin:0 0 12px}
+.sub-badge{display:inline-block;width:max-content;font-size:11px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin:2px 0}
+.sub-badge-active{background:rgba(46,160,90,.16);color:#1e7a45}
+.sub-badge-soon{background:rgba(237,162,124,.35);color:#9a4a1f}
+.sub-badge-expired{background:rgba(192,57,43,.14);color:#c0392b}
+html[data-theme="dark"] .sub-badge-active{color:#6fe3a5}
+html[data-theme="dark"] .sub-badge-soon{color:#eda27c}
+html[data-theme="dark"] .sub-badge-expired{color:#ff9a8a}
+.coach-client-row{flex-wrap:wrap}
+.coach-presets{display:flex;flex-wrap:wrap;gap:8px}
+.coach-preset{border:1.5px solid var(--card-line);background:transparent;color:inherit;font:inherit;font-weight:800;padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}
+.coach-preset.on{background:var(--terra,#c7502b);border-color:var(--terra,#c7502b);color:#fff}
+.lock-snap{margin-top:12px;justify-content:center}
+.lock-snap[hidden]{display:none}
