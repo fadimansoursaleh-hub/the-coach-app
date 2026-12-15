@@ -17,8 +17,12 @@
 <meta name="description" content="Your workout app: train, track water and weight, and chat with MOTI." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=6" />
+<!-- Fonts load without blocking first paint: if Google Fonts is slow or
+     unreachable, the page still opens instantly in system fonts and
+     swaps Archivo/Playfair in when they arrive. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet" /></noscript>
+<link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
 <!-- MOTI robot symbol -->
@@ -335,8 +339,9 @@
         <p class="modal-sub" data-i18n="askSub">Ask about online coaching, getting started, or what working with Dahlia looks like.</p>
         <div class="moti-chat">
           <div class="chat-log" id="chatLog" aria-live="polite"></div>
+          <div class="quick-chips" id="quickChips" role="group" aria-label="Quick questions for MOTI" data-i18n-aria="quickAria"></div>
           <form class="chat-form" id="chatForm">
-            <input id="chatInput" type="text" maxlength="1000" autocomplete="off" placeholder="Ask about online coaching…" data-i18n-ph="chatPh" aria-label="Ask MOTI" data-i18n-aria="askMotiAria" />
+            <input id="chatInput" type="text" maxlength="600" autocomplete="off" placeholder="Ask about online coaching…" data-i18n-ph="chatPh" aria-label="Ask MOTI" data-i18n-aria="askMotiAria" />
             <button class="btn btn-ink" type="submit" data-i18n="askBtn">Ask</button>
           </form>
           <button class="lead-open" id="leadOpen" type="button" data-i18n="leadBtn">&#128233; Leave your question</button>
@@ -363,7 +368,7 @@
   </div>
 </div>
 
-<script src="config.js?v=6"></script>
-<script src="app.js?v=6" defer></script>
+<script src="config.js?v=7"></script>
+<script src="app.js?v=7" defer></script>
 </body>
 </html>
